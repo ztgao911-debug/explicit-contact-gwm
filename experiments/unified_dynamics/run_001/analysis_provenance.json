@@ -1,0 +1,13 @@
+{
+  "script_sha256": "3f780d257132153f30cb1d84f94b4a173519c02d7dbc6dbf78dc49c5d36885a3",
+  "post_run_analysis_only": true,
+  "training_math_weights_and_protocol_not_modified_after_results": true,
+  "evaluation_only_source_repair_record": "evaluation_technical_fix.json",
+  "postprocessing_script_sha256": {
+    "scripts/report_unified_dynamics.py": "3f780d257132153f30cb1d84f94b4a173519c02d7dbc6dbf78dc49c5d36885a3",
+    "scripts/diagnose_unified_failure.py": "5d3feb3cac5ad49f9a54451f0bb57ffbf5fcd3c66834c1ca7dfd4d47789cc46d",
+    "scripts/diagnose_unified_integration.py": "b56a8bbf30a9c9ebfab8807c2353366ac2550d0a3250a1db3e9958dcfb365e00",
+    "scripts/audit_unified_substeps.py": "36030f796a6d77cc140e4f98fb43af276aac34c74d39c784f17c3934834b66b0",
+    "scripts/prepare_unified_dynamics.py": "3a22cf624d59cf2a0a0e6dde784d527ccfade8b9dd1f93124967fd03ef293878"
+  }
+}

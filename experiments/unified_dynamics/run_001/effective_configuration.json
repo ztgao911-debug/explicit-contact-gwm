@@ -1,0 +1,42 @@
+{
+  "seed": 7,
+  "variants": [
+    "RAW",
+    "G",
+    "G0",
+    "M"
+  ],
+  "training_updates_maximum": 500,
+  "batch_size": 16,
+  "training_horizon": 3,
+  "substeps": 5,
+  "h_s": 0.002,
+  "dt_s": 0.01,
+  "acceleration_cap_each_learned_branch_m_s2": 20480.0,
+  "parameter_count_new_each": 44550,
+  "parameter_count_old_each": 45324,
+  "unchanged_training": {
+    "updates": 500,
+    "batch_size": 16,
+    "validation_interval": 50,
+    "minimum_learning_rate_fraction": 0.01,
+    "gradient_clip": 1.0,
+    "loss_multiplier": 100.0,
+    "position_loss_unit_m": 0.001,
+    "velocity_loss_unit_m_s": 0.1,
+    "neighborhood_weight": 0.5,
+    "branch_absolute_weight": 1.0,
+    "paired_response_weight": 1.0,
+    "milestone_updates": [
+      0,
+      500
+    ]
+  },
+  "no_search": true,
+  "old_comparison_and_search_catalog_fields_are_unused": [
+    "maximum_configurations",
+    "maximum_replication_candidates",
+    "comparison.variants",
+    "comparison.no_search_or_replication"
+  ]
+}

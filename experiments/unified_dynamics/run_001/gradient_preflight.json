@@ -1,0 +1,26 @@
+{
+  "RAW": {
+    "terminal_to_first_position_gradient_norm": 668203.3940269963,
+    "terminal_to_first_velocity_gradient_norm": 13347.058229011156,
+    "train_inference_bitwise_equal": true,
+    "optimizer_updates": 0
+  },
+  "G": {
+    "terminal_to_first_position_gradient_norm": 666024.090695921,
+    "terminal_to_first_velocity_gradient_norm": 13270.441428970486,
+    "train_inference_bitwise_equal": true,
+    "optimizer_updates": 0
+  },
+  "G0": {
+    "terminal_to_first_position_gradient_norm": 667728.7567150773,
+    "terminal_to_first_velocity_gradient_norm": 13309.50167897776,
+    "train_inference_bitwise_equal": true,
+    "optimizer_updates": 0
+  },
+  "M": {
+    "terminal_to_first_position_gradient_norm": 666744.9566117532,
+    "terminal_to_first_velocity_gradient_norm": 13285.836328701454,
+    "train_inference_bitwise_equal": true,
+    "optimizer_updates": 0
+  }
+}

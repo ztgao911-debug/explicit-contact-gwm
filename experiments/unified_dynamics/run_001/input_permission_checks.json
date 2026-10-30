@@ -1,0 +1,9 @@
+{
+  "evaluation_native_queries": {
+    "NEW_M": 12800
+  },
+  "G_RAW_G0_native_queries": 0,
+  "right_arrays_loaded": false,
+  "no_future_soft_inputs": true,
+  "within_step_tool_uses_current_x_v_only": true
+}

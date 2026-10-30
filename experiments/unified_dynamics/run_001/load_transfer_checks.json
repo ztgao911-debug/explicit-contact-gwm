@@ -1,0 +1,17 @@
+{
+  "NEW_RAW": {
+    "force_error_N": 0.0,
+    "torque_error_Nm": 0.0,
+    "maximum_projection_distance_m": 0.0
+  },
+  "NEW_M": {
+    "force_error_N": 1.9229626863835638e-16,
+    "torque_error_Nm": 1.5899003276961254e-17,
+    "maximum_projection_distance_m": 0.000999955703752021
+  },
+  "NEW_G0": {
+    "force_error_N": 0.0,
+    "torque_error_Nm": 0.0,
+    "maximum_projection_distance_m": 0.0009999982294401457
+  }
+}

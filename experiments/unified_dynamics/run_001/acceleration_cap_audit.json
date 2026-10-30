@@ -1,0 +1,13 @@
+{
+  "central_states_per_condition": 2760,
+  "conditions": [
+    "M",
+    "G"
+  ],
+  "maximum_required_mean_residual_m_s2": 11569.095399765612,
+  "rule": "max(160, 1.25*train_max) rounded UP by powers of two times 160",
+  "resolved_acceleration_cap_m_s2": 20480.0,
+  "not_a_guarantee_on_unobserved_substep_acceleration": true,
+  "left_labels_used_for_cap": false,
+  "right_arrays_loaded": false
+}

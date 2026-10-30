@@ -1,0 +1,8 @@
+{
+  "wall_start_epoch": 1793346402.702967,
+  "deadline_epoch": 1793353602.702967,
+  "budget_seconds": 7200,
+  "maximum_trainings": 4,
+  "seed": 7,
+  "updates_each": 500
+}

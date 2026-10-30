@@ -1,0 +1,77 @@
+[
+  {
+    "variant": "G",
+    "status": "algorithm_failure",
+    "attempt": 1,
+    "exception": "ValueError",
+    "error": "This pilot requires an exterior sphere center",
+    "traceback": "Traceback (most recent call last):\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/scripts/run_unified_dynamics.py\", line 296, in worker\n    result[\"training\"] = train(\n                         ~~~~~^\n        model, path, data, windows, objects[1], config, schedules, directory, deadline\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/scripts/unified_dynamics_training.py\", line 126, in train\n    branch, grid, minimum, inverted = window_loss(\n                                      ~~~~~~~~~~~^\n        path,\n        ^^^^^\n    ...<5 lines>...\n        deadline,\n        ^^^^^^^^^\n    )\n    ^\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/scripts/unified_dynamics_training.py\", line 65, in window_loss\n    x, v = path.step(x, v, robots)\n           ~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/src/contact_gwm/unified_dynamics.py\", line 239, in step\n    context, gates, features, physical, current = self.inputs(x, v, tools)\n                                                  ~~~~~~~~~~~^^^^^^^^^^^^^\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/src/contact_gwm/unified_dynamics.py\", line 197, in inputs\n    contacts, forces = self.conditions.condition(detached, robot, self.method)\n                       ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/src/contact_gwm/repaired_contact_pipeline.py\", line 136, in condition\n    query = self.surface.query(\n        state.centers,\n    ...<3 lines>...\n        self.legacy.config[\"sphere_radius_m\"],\n    )\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/src/contact_gwm/continuous_contact_surface.py\", line 140, in query\n    raise ValueError(\"This pilot requires an exterior sphere center\")\nValueError: This pilot requires an exterior sphere center\n",
+    "elapsed_seconds": 14.705346457994892
+  },
+  {
+    "variant": "RAW",
+    "status": "trained",
+    "attempt": 1,
+    "training": {
+      "updates_completed": 500,
+      "selected_step": 50,
+      "selection_score": 0.2253555657646498,
+      "training_elapsed_seconds": 205.70629550000012,
+      "finite_gradients": true,
+      "clipped_updates": 500,
+      "current_condition_queries": 248250,
+      "transfer_checks": {
+        "force_error_N": 0.0,
+        "torque_error_Nm": 0.0,
+        "maximum_projection_distance_m": 0.0
+      }
+    },
+    "native_queries": 0,
+    "reload_three_step_bitwise_equal": true,
+    "elapsed_seconds": 207.37717683300434
+  },
+  {
+    "variant": "M",
+    "status": "trained",
+    "attempt": 1,
+    "training": {
+      "updates_completed": 500,
+      "selected_step": 150,
+      "selection_score": 0.22088162639517375,
+      "training_elapsed_seconds": 439.5636948750034,
+      "finite_gradients": true,
+      "clipped_updates": 500,
+      "current_condition_queries": 248250,
+      "transfer_checks": {
+        "force_error_N": 3.688882027804963e-15,
+        "torque_error_Nm": 1.3877787807814457e-17,
+        "maximum_projection_distance_m": 0.0027204014911209923
+      }
+    },
+    "native_queries": 248250,
+    "reload_three_step_bitwise_equal": true,
+    "elapsed_seconds": 441.3031702080043
+  },
+  {
+    "variant": "G0",
+    "status": "trained",
+    "attempt": 1,
+    "training": {
+      "updates_completed": 500,
+      "selected_step": 250,
+      "selection_score": 0.17109165955778843,
+      "training_elapsed_seconds": 754.3290272500017,
+      "finite_gradients": true,
+      "clipped_updates": 500,
+      "current_condition_queries": 248250,
+      "transfer_checks": {
+        "force_error_N": 0.0,
+        "torque_error_Nm": 0.0,
+        "maximum_projection_distance_m": 0.0009999999999996886
+      }
+    },
+    "native_queries": 0,
+    "reload_three_step_bitwise_equal": true,
+    "elapsed_seconds": 756.1239785420039
+  }
+]

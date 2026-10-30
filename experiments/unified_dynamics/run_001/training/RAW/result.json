@@ -1,0 +1,22 @@
+{
+  "variant": "RAW",
+  "status": "trained",
+  "attempt": 1,
+  "training": {
+    "updates_completed": 500,
+    "selected_step": 50,
+    "selection_score": 0.2253555657646498,
+    "training_elapsed_seconds": 205.70629550000012,
+    "finite_gradients": true,
+    "clipped_updates": 500,
+    "current_condition_queries": 248250,
+    "transfer_checks": {
+      "force_error_N": 0.0,
+      "torque_error_Nm": 0.0,
+      "maximum_projection_distance_m": 0.0
+    }
+  },
+  "native_queries": 0,
+  "reload_three_step_bitwise_equal": true,
+  "elapsed_seconds": 207.37717683300434
+}

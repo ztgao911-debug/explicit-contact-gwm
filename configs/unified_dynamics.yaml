@@ -1,0 +1,125 @@
+reference_commit: 94763a0
+report_directory: experiments/unified_dynamics/run_001
+output_directory: outputs/unified_dynamics/run_001
+base_protocol_config: configs/train_contact_response.yaml
+data_directory: data/mujoco_soft_pilot/pilot_001
+pilot_directory: outputs/contact_response_training/run_001
+reference_checkpoint: outputs/contact_response_training/run_001/expanded_absolute/checkpoint.pt
+seed: 7
+replication_seeds: []
+maximum_configurations: 2
+maximum_replication_candidates: 0
+wall_clock_budget_seconds: 7200
+cpu_threads: 1
+model:
+  hidden_dim: 128
+  dt: 0.01
+  contact_sigma: 0.02
+  max_position_residual: 0.016
+  max_velocity_increment: 1.6
+  autonomous: true
+training:
+  updates: 500
+  batch_size: 16
+  validation_interval: 50
+  minimum_learning_rate_fraction: 0.01
+  gradient_clip: 1.0
+  loss_multiplier: 100.0
+  position_loss_unit_m: 0.001
+  velocity_loss_unit_m_s: 0.1
+  neighborhood_weight: 0.5
+  branch_absolute_weight: 1.0
+  paired_response_weight: 1.0
+  milestone_updates:
+  - 0
+  - 500
+validation:
+  horizon: 5
+  ordinary_left_starts:
+  - 70
+  - 110
+  - 140
+  - 150
+  - 170
+  - 210
+  branch_starts:
+  - 0
+  fixed_position_velocity_weights:
+  - 0.5
+  - 0.5
+  fixed_phase_weights: equal_press_hold_release_recover
+  fixed_region_weights: equal_active_ROI
+  temporal_reduction: pool_all_five_endpoints
+  checkpoint_mesh_penalty: 0.0
+evaluation:
+  horizons:
+  - 5
+  - 10
+  - 20
+  ordinary_starts:
+  - 20
+  - 70
+  - 110
+  - 140
+  - 150
+  - 170
+  - 210
+  ranking_phases:
+  - press
+  - hold
+  - release
+  - recover
+  approach_start: 20
+  physical_gate: all_ordinary_control_and_all_18_left_branch_windows
+  inversion_threshold: 0.0
+  mesh_training_margin: 0.1
+technical_fault_policy:
+  maximum_retries_per_configuration_seed: 1
+  preserve_every_attempt: true
+  algorithm_failures_are_not_retried: true
+  timeout_distinct_from_algorithm_failure: true
+comparison:
+  variants:
+  - RAW
+  - G
+  - G0
+  parent_protocol: experiments/short_multistep/run_001/protocol.json
+  horizon: 3
+  learning_rate: 0.0001
+  velocity_weight: 0.5
+  mesh_weight: 0.001
+  seed: 7
+  no_search_or_replication: true
+  raw_gate: constant_one_without_contact_information
+  raw_context_dimension: 36
+  evaluation_methods:
+  - RAW
+  - G
+  - G0
+  - CV
+experiments:
+  seeds:
+  - 7
+  maximum_trainings: 4
+  maximum_parallel_workers: 2
+  variants:
+  - RAW
+  - G
+  - G0
+  - M
+  parent_report: experiments/ab_training_force/run_001
+  parent_output: outputs/ab_training_force/run_001
+unified:
+  substeps: 5
+  integrator: semiimplicit_euler
+  acceleration_cap_m_s2: 160.0
+  learning_rate_schedule_length: 2000
+  schedule_length: 2000
+  head_output_dimension: 3
+  nodal_load: closest_surface_triangle_barycentric_plus_exact_wrench_couple
+  external_substep_motion: linear_extrapolation_of_current_actual_and_command_kinematics
+  condition_gradient: stop_gradient_geometry_force_and_nodal_transfer; state_features_attached
+  readiness: new_G finite/pinned/no_flips; no worse than old_G in contact active/ROI
+    x/v and balanced x/v; balanced velocity <= CV; all 3 faster_down x/v cosines positive
+    with amplitudes [0.5,2]
+  replication: not in this seed7 pipeline experiment; no automatic extra seeds/configurations

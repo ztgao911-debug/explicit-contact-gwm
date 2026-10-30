@@ -1,0 +1,14 @@
+{
+  "frozen_rule": "new_G finite/pinned/no_flips; no worse than old_G in contact active/ROI x/v and balanced x/v; balanced velocity <= CV; all 3 faster_down x/v cosines positive with amplitudes [0.5,2]",
+  "passed": false,
+  "blocking_reason": "G produced no complete finite validation checkpoint and failed after 9 updates",
+  "missing_model_not_scored_as_zero_error": true,
+  "multi_seed_rechecks_started": 0,
+  "independent_test_verified": false,
+  "blocking_reasons": [
+    "G failed after 9 updates without a complete validation checkpoint",
+    "M has a flipped window (3 recorded and 12 substep states)",
+    "Native full-acceleration semiimplicit Euler at 2ms also fails in the same window",
+    "No new trained model improves balanced position and velocity together"
+  ]
+}

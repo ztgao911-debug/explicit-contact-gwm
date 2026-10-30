@@ -1,0 +1,145 @@
+{
+  "ignored_large_artifacts": {
+    "outputs/unified_dynamics/run_001/all_evaluation_substeps.npz": {
+      "sha256": "31ffc8ba381dc5a5c44629d6cc5e5f246af5ce0746e3ea51ccf978891f6d297a",
+      "bytes": 67564068
+    },
+    "outputs/unified_dynamics/run_001/evaluation/ordinary/one_step_predictions.npz": {
+      "sha256": "624920f88e4d56674e213f1f809ff78e95cf4a3201917e9dedf838ae4662a653",
+      "bytes": 45138304
+    },
+    "outputs/unified_dynamics/run_001/evaluation/ordinary/rollout_predictions.npz": {
+      "sha256": "bc2ba2bb9806a9746bed5552c55cd297de5e5722ae690ee8ca4552d7a570ea14",
+      "bytes": 17866394
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/110_base_predictions.npz": {
+      "sha256": "34ae625ab4044c891dc254108b9ec59a49d1b30d3ffb0a8471b73ece7cd42a7b",
+      "bytes": 601251
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/110_deeper_predictions.npz": {
+      "sha256": "50e945cb6d24ab76e9e958078b26f26caa4fa19ff8cd01bdb1d71b383064331a",
+      "bytes": 602237
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/110_detach_predictions.npz": {
+      "sha256": "e16ba4b60f63e97bca6cb0289bb9adc316c9fdd00c9a2822e022a99fa539e35c",
+      "bytes": 610989
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/110_faster_down_predictions.npz": {
+      "sha256": "37bf5b3264a35dabaecf5dc7b43eac79a35907b4786f1caab7bddf1288e4cf7f",
+      "bytes": 601607
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/110_masks.npz": {
+      "sha256": "f1e7f7b95d2d0e05cc264e34bbac1cc3f45131db4eeddce10106595bbc3d8acc",
+      "bytes": 866
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/110_shift_left_predictions.npz": {
+      "sha256": "6b806db7b683ba208f6dd6e5781abb474ddb9ccfba983d97919962523ac70931",
+      "bytes": 609329
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/110_shift_right_predictions.npz": {
+      "sha256": "bc61c32499b8bf20994df18f907636e3e618a994b479c8e830f17937b90e8996",
+      "bytes": 604161
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/150_base_predictions.npz": {
+      "sha256": "da839b887785423b7a60306f65c3555889340db495aa4366ca894e6ac9e5b64d",
+      "bytes": 605180
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/150_deeper_predictions.npz": {
+      "sha256": "ec1f3704fd4cd19a50d7dea5e489fd1eeeaee59754718ddbdf72461f386adb4e",
+      "bytes": 603138
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/150_detach_predictions.npz": {
+      "sha256": "3494f451322958a278ecdf6d741382405faacc2dc6aea44e0f8455a46968989b",
+      "bytes": 610759
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/150_faster_down_predictions.npz": {
+      "sha256": "b9cac4f59fd4aa0cf118d073c369ec0a0ad2a5e33fbfbbdec5383420ad116d58",
+      "bytes": 605070
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/150_masks.npz": {
+      "sha256": "2ac34b78f6c1659f6a2ad02d0185218402c334d95ed071691b54a3ac31b4e4f4",
+      "bytes": 866
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/150_shift_left_predictions.npz": {
+      "sha256": "ebb947b5e3aec9de3e67a43dbb4fd2f4a3cf03b881e1f5e8f9f84970429cc1a5",
+      "bytes": 612686
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/150_shift_right_predictions.npz": {
+      "sha256": "f139ad6e219f95c9d2283b4789146701820e4038ac08a339b87e26f3cced4f9d",
+      "bytes": 606808
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/70_base_predictions.npz": {
+      "sha256": "f84315b6ddf4d4a4cb54e2301aa953184dfdcf5df67a224ad2b38d02c4e9403b",
+      "bytes": 609773
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/70_deeper_predictions.npz": {
+      "sha256": "839df9125853fba96d27b9fc8a8034e5972716d608ccd6592219257718ff47a6",
+      "bytes": 611689
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/70_detach_predictions.npz": {
+      "sha256": "289abc2a3a5821eee4cf2e8c957f49a2d3bd3025eae54d2901d5c6046940c3c2",
+      "bytes": 608825
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/70_faster_down_predictions.npz": {
+      "sha256": "bfd959e0845890252ec8d972c8aad9ab636a3de3b3e43efcab1a5e8f533cdca8",
+      "bytes": 610108
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/70_masks.npz": {
+      "sha256": "23513a15e17cf851a200f194dacff0f06e2b663b940a889396e7fa8b0ae3a894",
+      "bytes": 865
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/70_shift_left_predictions.npz": {
+      "sha256": "e425271ee87ffb62ac6fb58da7fe6e62fafa4a6b88e6f330d8a5c805cd791fd6",
+      "bytes": 605385
+    },
+    "outputs/unified_dynamics/run_001/evaluation/response_evaluation/70_shift_right_predictions.npz": {
+      "sha256": "9043badfc7765f2efe0cd3ce950f44e344498e3c75d137b1cb7293ace2eecc49",
+      "bytes": 611884
+    },
+    "outputs/unified_dynamics/run_001/failed_G_training_replay.npz": {
+      "sha256": "77ed82d5a3043f853def10a24d235a11cbbb0d662b6770a27bc83328d2cf0fce",
+      "bytes": 855303
+    },
+    "outputs/unified_dynamics/run_001/native_acceleration_oracle.npz": {
+      "sha256": "2ed8e36c36becb67db613132e853360c468f42fffdf7fe4dc0ad1ca49f4bb051",
+      "bytes": 5030975
+    },
+    "outputs/unified_dynamics/run_001/schedule_7.npz": {
+      "sha256": "cc45c3dc21c260f81ef7d2d8d25efeedd187982d7462acf464a1504069cf09a1",
+      "bytes": 264773
+    },
+    "outputs/unified_dynamics/run_001/train/G/attempt_01/last_weights.pt": {
+      "sha256": "e64d1b0077953976bedfc81a62f8134af0bfc73095099f0d693cfc4c6a4a8967",
+      "bytes": 199903
+    },
+    "outputs/unified_dynamics/run_001/train/G0/attempt_01/checkpoint.pt": {
+      "sha256": "70e516438923c651d371311d162434af557fea8916528b47982580dcd6aab276",
+      "bytes": 199925
+    },
+    "outputs/unified_dynamics/run_001/train/G0/attempt_01/last_weights.pt": {
+      "sha256": "fc9e7591ddb2683866816e495206ab297c77b38da2fc9355cdd9efd76a38d89c",
+      "bytes": 199903
+    },
+    "outputs/unified_dynamics/run_001/train/M/attempt_01/checkpoint.pt": {
+      "sha256": "6ee14501359b3776952a794e19d7547b6f016701b56b632fed75e2fc3ddb2a16",
+      "bytes": 199925
+    },
+    "outputs/unified_dynamics/run_001/train/M/attempt_01/last_weights.pt": {
+      "sha256": "d2b0fc5fc710963c4fd9f4411f904922ec3c69c9cfb394ed06c97ce4b1b06185",
+      "bytes": 199903
+    },
+    "outputs/unified_dynamics/run_001/train/RAW/attempt_01/checkpoint.pt": {
+      "sha256": "5cd8969b6d057d7ef35b8d2c8de6cda4301937570e66a15f6ca6249f76b647b3",
+      "bytes": 199925
+    },
+    "outputs/unified_dynamics/run_001/train/RAW/attempt_01/last_weights.pt": {
+      "sha256": "3b2296c5b7dec48460bc76595790a0938f201c1229ee4dd5c7ae8d8512b98586",
+      "bytes": 199903
+    },
+    "outputs/unified_dynamics/run_001/triggered_routes.npz": {
+      "sha256": "760314d0d79623171f67a9517d9e0a7820ac054f6e908fb3ca33c9370366bc1b",
+      "bytes": 2470325
+    }
+  },
+  "total_bytes": 151523005
+}

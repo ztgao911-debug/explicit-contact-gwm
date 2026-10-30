@@ -1,0 +1,94 @@
+[
+  {
+    "update": 0,
+    "scores": {
+      "joint_score": null,
+      "position_score": null,
+      "velocity_score": null,
+      "coverage_complete": false,
+      "expected_cells": 8,
+      "observed_cells": 8,
+      "missing_cells": [],
+      "duplicate_cells": [],
+      "invalid_cells": [],
+      "position_unit_m": 0.001,
+      "velocity_unit_m_s": 0.1
+    },
+    "rows": [
+      {
+        "phase": "hold",
+        "region": "active",
+        "horizon": 5,
+        "node_count": 3675,
+        "position_rmse_m": 0.021720347345316932,
+        "velocity_rmse_m_s": 0.6583347016953616
+      },
+      {
+        "phase": "hold",
+        "region": "contact_neighborhood",
+        "horizon": 5,
+        "node_count": 1510,
+        "position_rmse_m": 0.033883491274763096,
+        "velocity_rmse_m_s": 1.0262460386014172
+      },
+      {
+        "phase": "press",
+        "region": "active",
+        "horizon": 5,
+        "node_count": 3675,
+        "position_rmse_m": 0.015230142562553855,
+        "velocity_rmse_m_s": 0.4599931106332153
+      },
+      {
+        "phase": "press",
+        "region": "contact_neighborhood",
+        "horizon": 5,
+        "node_count": 990,
+        "position_rmse_m": 0.029343092232265486,
+        "velocity_rmse_m_s": 0.8860920356350058
+      },
+      {
+        "phase": "recover",
+        "region": "active",
+        "horizon": 5,
+        "node_count": 1050,
+        "position_rmse_m": 9.063062707019977e-05,
+        "velocity_rmse_m_s": 0.00428127920506091
+      },
+      {
+        "phase": "recover",
+        "region": "contact_neighborhood",
+        "horizon": 5,
+        "node_count": 195,
+        "position_rmse_m": 9.101055982087971e-05,
+        "velocity_rmse_m_s": 0.004526060452490895
+      },
+      {
+        "phase": "release",
+        "region": "active",
+        "horizon": 5,
+        "node_count": 6300,
+        "position_rmse_m": 0.014595185154958314,
+        "velocity_rmse_m_s": 0.4419786848539727
+      },
+      {
+        "phase": "release",
+        "region": "contact_neighborhood",
+        "horizon": 5,
+        "node_count": 2030,
+        "position_rmse_m": 0.025710274417869557,
+        "velocity_rmse_m_s": 0.7779901491838855
+      }
+    ],
+    "failures": [
+      {
+        "sourcecase": "branch/left_deep/70/shift_left",
+        "error": "This pilot requires an exterior sphere center"
+      },
+      {
+        "sourcecase": "branch/left_deep/110/shift_left",
+        "error": "This pilot requires an exterior sphere center"
+      }
+    ]
+  }
+]

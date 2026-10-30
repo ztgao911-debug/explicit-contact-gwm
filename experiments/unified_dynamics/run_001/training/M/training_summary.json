@@ -1,0 +1,14 @@
+{
+  "updates_completed": 500,
+  "selected_step": 150,
+  "selection_score": 0.22088162639517375,
+  "training_elapsed_seconds": 439.5636948750034,
+  "finite_gradients": true,
+  "clipped_updates": 500,
+  "current_condition_queries": 248250,
+  "transfer_checks": {
+    "force_error_N": 3.688882027804963e-15,
+    "torque_error_Nm": 1.3877787807814457e-17,
+    "maximum_projection_distance_m": 0.0027204014911209923
+  }
+}

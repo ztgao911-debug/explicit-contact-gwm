@@ -1,0 +1,21 @@
+{
+  "started_epoch": 1793347697.946871,
+  "technical_fault": "Evaluation CV called nonexistent legacy.constant_velocity_step; failed before evaluate_trial",
+  "training_attempts_restarted": 0,
+  "affected_results": "evaluation not started; all trained and failed weights retained unchanged",
+  "code_path": "scripts/run_unified_dynamics.py",
+  "original_source_sha256": "2c633fea24372d637f377b0346f3f6f3a4641ffac66991fa180df73ef4de3a1c",
+  "training_artifact_sha256_before_fix": {
+    "outputs/unified_dynamics/run_001/train/RAW/attempt_01/checkpoint.pt": "5cd8969b6d057d7ef35b8d2c8de6cda4301937570e66a15f6ca6249f76b647b3",
+    "outputs/unified_dynamics/run_001/train/RAW/attempt_01/last_weights.pt": "3b2296c5b7dec48460bc76595790a0938f201c1229ee4dd5c7ae8d8512b98586",
+    "outputs/unified_dynamics/run_001/train/M/attempt_01/checkpoint.pt": "6ee14501359b3776952a794e19d7547b6f016701b56b632fed75e2fc3ddb2a16",
+    "outputs/unified_dynamics/run_001/train/M/attempt_01/last_weights.pt": "d2b0fc5fc710963c4fd9f4411f904922ec3c69c9cfb394ed06c97ce4b1b06185",
+    "outputs/unified_dynamics/run_001/train/G/attempt_01/last_weights.pt": "e64d1b0077953976bedfc81a62f8134af0bfc73095099f0d693cfc4c6a4a8967",
+    "outputs/unified_dynamics/run_001/train/G0/attempt_01/checkpoint.pt": "70e516438923c651d371311d162434af557fea8916528b47982580dcd6aab276",
+    "outputs/unified_dynamics/run_001/train/G0/attempt_01/last_weights.pt": "fc9e7591ddb2683866816e495206ab297c77b38da2fc9355cdd9efd76a38d89c"
+  },
+  "number_of_repairs": 1,
+  "fixed_source_sha256": "5f6e661b1a175e2769d922d13ed83166bd91da3f1e9bf9f6116419087eb38c02",
+  "repair_seconds_before_re_evaluation": 0.23315691947937012,
+  "changes": "Correct CV dispatch; explicit evaluation-only continuation guarded by original/fixed hashes and unchanged training weights"
+}

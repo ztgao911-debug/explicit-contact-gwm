@@ -1,0 +1,81 @@
+{
+  "trigger": "NEW_M inverted at left_deep110 deeper horizons18/19/20",
+  "case": {
+    "split": "validation",
+    "trajectory": "left_deep",
+    "frame": "110",
+    "variant": "deeper",
+    "file": "outputs/repaired_contact_mainline/run_001/interventions/110_deeper_native.npz",
+    "sha256": "81dd0ca4c2efe2a5d2aa7efd1aa7aaba9c7210bae3c33f256421cc1447b07a19"
+  },
+  "optimizer_updates": 0,
+  "resolutions_predeclared": [
+    5,
+    50
+  ],
+  "full_native_acceleration_includes_internal_and_contact": true,
+  "neither_configuration_is_a_learned_model": true,
+  "integrator": "semiimplicit Euler, differs from native implicitfast",
+  "initial_soft_state_only_no_future_refill": true,
+  "within_step_tool": "same current-x/v extrapolation as frozen model",
+  "outcomes": [
+    {
+      "substeps_per_10ms": 5,
+      "h_s": 0.002,
+      "complete_steps": 1,
+      "error": "inverted_substep_included_in_archive",
+      "elapsed_seconds": 0.006744083992089145,
+      "macro_physics": {
+        "eligible": false,
+        "recorded_states": 2,
+        "completed_steps": 1,
+        "expected_steps": 20,
+        "complete": false,
+        "nonfinite_states": 0,
+        "nonfinite_volume_states": 0,
+        "fixed_boundary_violating_states": 0,
+        "fixed_increment_violating_states": 0,
+        "max_fixed_position_error_m": 0.0,
+        "max_fixed_velocity_m_s": 0.0,
+        "inverted_states": 0,
+        "inverted_horizons": [],
+        "minimum_volume_ratio": 0.6192156152129789
+      },
+      "all_substep_minimum_volume_ratio": -1.215341505978398,
+      "position_1_um": 30.816188792442173,
+      "velocity_1_mm_s": 18.91732767729846
+    },
+    {
+      "substeps_per_10ms": 50,
+      "h_s": 0.0002,
+      "complete_steps": 20,
+      "error": null,
+      "elapsed_seconds": 0.6316178749984829,
+      "macro_physics": {
+        "eligible": true,
+        "recorded_states": 21,
+        "completed_steps": 20,
+        "expected_steps": 20,
+        "complete": true,
+        "nonfinite_states": 0,
+        "nonfinite_volume_states": 0,
+        "fixed_boundary_violating_states": 0,
+        "fixed_increment_violating_states": 0,
+        "max_fixed_position_error_m": 0.0,
+        "max_fixed_velocity_m_s": 0.0,
+        "inverted_states": 0,
+        "inverted_horizons": [],
+        "minimum_volume_ratio": 0.5243902044442769
+      },
+      "all_substep_minimum_volume_ratio": 0.523804963761523,
+      "position_1_um": 0.3014246583184846,
+      "velocity_1_mm_s": 0.061083674130717434,
+      "position_5_um": 0.4967377224573748,
+      "velocity_5_mm_s": 0.04253363454742177,
+      "position_10_um": 0.32552329843879757,
+      "velocity_10_mm_s": 0.06646625175614523,
+      "position_20_um": 0.7730747230496883,
+      "velocity_20_mm_s": 0.1048485230051091
+    }
+  ]
+}

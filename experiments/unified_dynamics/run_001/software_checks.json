@@ -1,0 +1,55 @@
+{
+  "pytest": {
+    "command": "python -m pytest",
+    "tests": 253,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_seconds": 5.648,
+    "result": "253 passed in 5.69s"
+  },
+  "ruff": {
+    "command": "ruff check .",
+    "exit_code": 0
+  },
+  "gradient_preflight": {
+    "RAW": {
+      "terminal_to_first_position_gradient_norm": 668203.3940269963,
+      "terminal_to_first_velocity_gradient_norm": 13347.058229011156,
+      "train_inference_bitwise_equal": true,
+      "optimizer_updates": 0
+    },
+    "G": {
+      "terminal_to_first_position_gradient_norm": 666024.090695921,
+      "terminal_to_first_velocity_gradient_norm": 13270.441428970486,
+      "train_inference_bitwise_equal": true,
+      "optimizer_updates": 0
+    },
+    "G0": {
+      "terminal_to_first_position_gradient_norm": 667728.7567150773,
+      "terminal_to_first_velocity_gradient_norm": 13309.50167897776,
+      "train_inference_bitwise_equal": true,
+      "optimizer_updates": 0
+    },
+    "M": {
+      "terminal_to_first_position_gradient_norm": 666744.9566117532,
+      "terminal_to_first_velocity_gradient_norm": 13285.836328701454,
+      "train_inference_bitwise_equal": true,
+      "optimizer_updates": 0
+    }
+  },
+  "reloaded_models_three_step_bitwise_equal": {
+    "RAW": true,
+    "M": true,
+    "G0": true
+  },
+  "training_native_queries": {
+    "G": null,
+    "RAW": 0,
+    "M": 248250,
+    "G0": 0
+  },
+  "physical_validity_is_separate_from_software_checks": true,
+  "future_supervision_poison_test_passed": true,
+  "native_current_force_not_used_in_G_G0_RAW_forward": true
+}

@@ -1,0 +1,6298 @@
+{
+  "per_method": {
+    "NEW_RAW": {
+      "scores": {
+        "coverage_complete": true,
+        "cells": [
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 4.0229405522454404e-08,
+            "velocity_mse_m2_s2": 1.428164523156052e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 1.3507768485182274e-07,
+            "velocity_mse_m2_s2": 9.50531193829542e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 3.9267914906362803e-07,
+            "velocity_mse_m2_s2": 4.966990043848408e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 6.161256809785642e-08,
+            "velocity_mse_m2_s2": 2.074722090179996e-05,
+            "node_count": 62
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 2.0521811612973263e-07,
+            "velocity_mse_m2_s2": 1.415439005555687e-05,
+            "node_count": 62
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 5.870602230232193e-07,
+            "velocity_mse_m2_s2": 6.940143458839808e-06,
+            "node_count": 62
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 5.104586426304322e-08,
+            "velocity_mse_m2_s2": 2.0712764441627042e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 1.8726442559542367e-07,
+            "velocity_mse_m2_s2": 1.7853455368319434e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 6.1113462276688e-07,
+            "velocity_mse_m2_s2": 9.070743562533427e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 1.1250671594233531e-07,
+            "velocity_mse_m2_s2": 4.7130413638324565e-05,
+            "node_count": 43
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 4.520711408859797e-07,
+            "velocity_mse_m2_s2": 4.5693035048882766e-05,
+            "node_count": 43
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 1.5620838788711967e-06,
+            "velocity_mse_m2_s2": 2.1605963778905845e-05,
+            "node_count": 43
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 8.631416429559482e-08,
+            "velocity_mse_m2_s2": 3.690045873476623e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 2.80879788978059e-07,
+            "velocity_mse_m2_s2": 2.6077676768097348e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 8.125627008522449e-07,
+            "velocity_mse_m2_s2": 1.572938095104425e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 8.938976654311876e-08,
+            "velocity_mse_m2_s2": 3.31026639071246e-05,
+            "node_count": 39
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 2.737477507451724e-07,
+            "velocity_mse_m2_s2": 1.856361384794985e-05,
+            "node_count": 39
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 7.877422172840462e-07,
+            "velocity_mse_m2_s2": 1.6571926537147466e-05,
+            "node_count": 39
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 9.488591477370837e-08,
+            "velocity_mse_m2_s2": 4.39274793165542e-05,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 2.68204176206447e-07,
+            "velocity_mse_m2_s2": 6.507271920437236e-05,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 7.352014384389196e-07,
+            "velocity_mse_m2_s2": 5.380099810413249e-05,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 1.9150752796462013e-07,
+            "velocity_mse_m2_s2": 7.655340230514117e-05,
+            "node_count": 154
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 4.4776528687614726e-07,
+            "velocity_mse_m2_s2": 0.0001440269515021757,
+            "node_count": 154
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 8.68838869909967e-07,
+            "velocity_mse_m2_s2": 0.00010191966439387448,
+            "node_count": 154
+          }
+        ],
+        "position_score": 0.38895930824506736,
+        "velocity_score": 0.003603787554336975,
+        "joint_score": 0.19628154789970217
+      },
+      "scores_match": true,
+      "physics_windows": [
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8749318148352676
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8889118581615907
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8552531131706896
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8549586075291806
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9367876798169705
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9491012293845665
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.960829411327073
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8749318148352676
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8744899523881914
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6052462356038792
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6071347546961567
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7593312464761075
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9468809720822742
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9607000935873534
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8773462896710984
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8936488736639057
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8691025122150015
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.869119129635061
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9435071593280725
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9467048182648178
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9577579427496669
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8773462896710984
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8784047553482573
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6480166931253015
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9438495410298501
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9577339572214968
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9588604786040381
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9441874390815111
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9510297933130002
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9624279522281857
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9639280867483675
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9631889324622429
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9606158685081605
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9026599931520944
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9246437570882139
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9055278246518608
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9000305659468979
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8989290250889507
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9026413544767155
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        }
+      ],
+      "physics_match": true,
+      "passed": true
+    },
+    "NEW_M": {
+      "scores": {
+        "coverage_complete": true,
+        "cells": [
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 8.230884816840344e-08,
+            "velocity_mse_m2_s2": 0.0012063472450701306,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 2.0986726835973264e-07,
+            "velocity_mse_m2_s2": 0.00011236673478419498,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 7.361266497093824e-07,
+            "velocity_mse_m2_s2": 0.002331058515633414,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 2.359007360689529e-07,
+            "velocity_mse_m2_s2": 0.003971294054397802,
+            "node_count": 62
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 5.945506619499014e-07,
+            "velocity_mse_m2_s2": 0.00037558568193961014,
+            "node_count": 62
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 2.2283089019256163e-06,
+            "velocity_mse_m2_s2": 0.007725448113712585,
+            "node_count": 62
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 3.704077484317078e-08,
+            "velocity_mse_m2_s2": 4.0088255099245553e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 1.2206384461322474e-07,
+            "velocity_mse_m2_s2": 6.412772218555584e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 3.5056912549512183e-07,
+            "velocity_mse_m2_s2": 0.00011068543471832655,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 1.17535443006062e-07,
+            "velocity_mse_m2_s2": 0.00017284962450425954,
+            "node_count": 43
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 3.6453270166177964e-07,
+            "velocity_mse_m2_s2": 0.0002918282782809411,
+            "node_count": 43
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 1.0259479091033647e-06,
+            "velocity_mse_m2_s2": 0.0005284407158220454,
+            "node_count": 43
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 6.57705608549735e-10,
+            "velocity_mse_m2_s2": 8.339575411862283e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 2.9922344770753086e-10,
+            "velocity_mse_m2_s2": 8.678083324460232e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 5.126025008205573e-10,
+            "velocity_mse_m2_s2": 6.45685334784761e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 1.0967780304782141e-09,
+            "velocity_mse_m2_s2": 1.0897450945021339e-05,
+            "node_count": 39
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 2.4714023653567115e-10,
+            "velocity_mse_m2_s2": 1.054305155590582e-05,
+            "node_count": 39
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 5.070380202181711e-10,
+            "velocity_mse_m2_s2": 9.022268086664114e-06,
+            "node_count": 39
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 4.945151387922535e-08,
+            "velocity_mse_m2_s2": 4.3007153966859576e-05,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 8.274611963436624e-08,
+            "velocity_mse_m2_s2": 4.268732279266408e-05,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 6.884871584664222e-08,
+            "velocity_mse_m2_s2": 3.20716930966773e-05,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 1.607971645139136e-07,
+            "velocity_mse_m2_s2": 0.0001305129773444411,
+            "node_count": 154
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 2.6749506314772156e-07,
+            "velocity_mse_m2_s2": 0.00011514771731941596,
+            "node_count": 154
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 2.118681157083818e-07,
+            "velocity_mse_m2_s2": 7.731120442345427e-05,
+            "node_count": 154
+          }
+        ],
+        "position_score": 0.28955333522830307,
+        "velocity_score": 0.07260331553234743,
+        "joint_score": 0.18107832538032526
+      },
+      "scores_match": true,
+      "physics_windows": [
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998259
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6418537219811347
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6003411753113661
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7412703947193435
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.869845054234466
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9962626783992288
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9965567369769023
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998259
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.31931424462564567
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.21415751166924513
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.438293054217091
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6911665192732043
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9967099732689633
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9973879660228135
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998259
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6293237250888863
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6659280751867566
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.781818912942449
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8970615223278559
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9976819905147296
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9995931255671668
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998259
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.40429923461456685
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.1612505206266183
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.5339980791011623
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7315868368635176
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9957412103657662
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9987232726449845
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998259
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.99999999999981
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998312
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.999999999999842
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998509
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998367
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998117
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.765782816275554
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9325867817579708
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7876434175035694
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7469505139685295
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6584000991603394
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7691894485461193
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.16125050867388646
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.43240651253441365
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.19092253369414838
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "deeper",
+          "independent": {
+            "eligible": false,
+            "inverted_states": 3,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": -0.22627507956185228
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.3108798899551077
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.5878572754978342
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.623639765050794
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.5415402336684257
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.44513561315478417
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.597161478469125
+          },
+          "matches": true
+        }
+      ],
+      "physics_match": true,
+      "passed": true
+    },
+    "NEW_G0": {
+      "scores": {
+        "coverage_complete": true,
+        "cells": [
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 1.797642204867549e-07,
+            "velocity_mse_m2_s2": 6.804915512449318e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 4.02420630884348e-07,
+            "velocity_mse_m2_s2": 9.376286899427444e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 8.577203092213004e-07,
+            "velocity_mse_m2_s2": 0.0004158144084599382,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 3.422362755012359e-07,
+            "velocity_mse_m2_s2": 0.00014891054161952065,
+            "node_count": 62
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 1.0105420580268886e-06,
+            "velocity_mse_m2_s2": 0.0002542615288088038,
+            "node_count": 62
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 2.332821703006206e-06,
+            "velocity_mse_m2_s2": 0.0012635383354207338,
+            "node_count": 62
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 1.0060901995802456e-07,
+            "velocity_mse_m2_s2": 3.435224694685688e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 2.253002926320198e-07,
+            "velocity_mse_m2_s2": 2.9311424368303167e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 5.141992522104134e-07,
+            "velocity_mse_m2_s2": 1.424158750729244e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 1.423267912363384e-07,
+            "velocity_mse_m2_s2": 0.00011310757536335838,
+            "node_count": 43
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 4.2803798330448336e-07,
+            "velocity_mse_m2_s2": 7.322832006395253e-05,
+            "node_count": 43
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 1.3147921236953298e-06,
+            "velocity_mse_m2_s2": 3.9244308134828816e-05,
+            "node_count": 43
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 6.646071384405278e-10,
+            "velocity_mse_m2_s2": 8.351613306692602e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 3.0518340177843886e-10,
+            "velocity_mse_m2_s2": 8.566803394329096e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 4.1737768710007875e-10,
+            "velocity_mse_m2_s2": 6.4242596845682985e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 1.0428339215804072e-09,
+            "velocity_mse_m2_s2": 1.106153589448953e-05,
+            "node_count": 39
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 3.7121672178780444e-10,
+            "velocity_mse_m2_s2": 1.028143053949193e-05,
+            "node_count": 39
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 3.3645144158360514e-10,
+            "velocity_mse_m2_s2": 8.996543738774542e-06,
+            "node_count": 39
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 7.570638549693403e-08,
+            "velocity_mse_m2_s2": 0.00011258496126278662,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 1.1638801208084248e-07,
+            "velocity_mse_m2_s2": 0.00010905245320821862,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 6.195227301588311e-08,
+            "velocity_mse_m2_s2": 3.147750825177507e-05,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 1.907169434420937e-07,
+            "velocity_mse_m2_s2": 0.0003407352477781302,
+            "node_count": 154
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 3.7095114336573717e-07,
+            "velocity_mse_m2_s2": 0.00035357201328357516,
+            "node_count": 154
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 2.1135271896447103e-07,
+            "velocity_mse_m2_s2": 7.412441900533573e-05,
+            "node_count": 154
+          }
+        ],
+        "position_score": 0.370040658618399,
+        "velocity_score": 0.015096046209002179,
+        "joint_score": 0.1925683524137006
+      },
+      "scores_match": true,
+      "physics_windows": [
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998259
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8959917121610074
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8417037695143568
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8478043436354649
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9367876798169705
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9964603396848923
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9982814107523242
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998259
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9036352320047917
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6052462356038792
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6071347546961567
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7593312464761075
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.995640475942266
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9973879660228135
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998259
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8311271029370881
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7676328730464315
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8508117895099715
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9435071593280725
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9980474322836634
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9986179812376323
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998259
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7559498191595271
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6480166931253015
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9973227719262135
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9981257954109056
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998259
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.99999999999981
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998312
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.999999999999842
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998509
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998367
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998117
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8734833342464471
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9325867817579708
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8766309459218634
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8501513069814273
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7568549061311051
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8700107329827259
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7634189115006209
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7755105268930801
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7444552080586269
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.69563554398549
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.76071353203586
+          },
+          "matches": true
+        }
+      ],
+      "physics_match": true,
+      "passed": true
+    },
+    "OLD_RAW": {
+      "scores": {
+        "coverage_complete": true,
+        "cells": [
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 1.8487216931265138e-08,
+            "velocity_mse_m2_s2": 1.753432034933856e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 6.53870353287268e-08,
+            "velocity_mse_m2_s2": 1.4235315074927769e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 1.9473652453094198e-07,
+            "velocity_mse_m2_s2": 1.2649761617195238e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 3.424627271641792e-08,
+            "velocity_mse_m2_s2": 2.295542515658146e-05,
+            "node_count": 62
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 1.2020598347588543e-07,
+            "velocity_mse_m2_s2": 1.8394966539779314e-05,
+            "node_count": 62
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 3.5846052457660507e-07,
+            "velocity_mse_m2_s2": 1.4850895841818475e-05,
+            "node_count": 62
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 2.9359235172819752e-08,
+            "velocity_mse_m2_s2": 2.259096999684415e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 1.1718026277918936e-07,
+            "velocity_mse_m2_s2": 2.168767814530809e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 3.9438808390383255e-07,
+            "velocity_mse_m2_s2": 1.590494214107314e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 9.928179732999934e-08,
+            "velocity_mse_m2_s2": 5.263319801102276e-05,
+            "node_count": 43
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 4.1346425757797847e-07,
+            "velocity_mse_m2_s2": 5.0934406090540654e-05,
+            "node_count": 43
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 1.417646895617275e-06,
+            "velocity_mse_m2_s2": 2.6226639661533088e-05,
+            "node_count": 43
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 6.847951340281913e-08,
+            "velocity_mse_m2_s2": 5.908376774546076e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 2.4334225230285724e-07,
+            "velocity_mse_m2_s2": 4.4342310901255536e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 7.404022460145405e-07,
+            "velocity_mse_m2_s2": 3.184519965214894e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 3.435634245001194e-08,
+            "velocity_mse_m2_s2": 3.212554185018637e-05,
+            "node_count": 39
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 1.0694122888342748e-07,
+            "velocity_mse_m2_s2": 1.595917451419009e-05,
+            "node_count": 39
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 3.3009546557718105e-07,
+            "velocity_mse_m2_s2": 2.064408868368304e-05,
+            "node_count": 39
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 8.941876294458667e-08,
+            "velocity_mse_m2_s2": 5.554731465632484e-05,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 2.6606721172573216e-07,
+            "velocity_mse_m2_s2": 6.716659839048929e-05,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 6.293262952389977e-07,
+            "velocity_mse_m2_s2": 4.138821875260816e-05,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 2.5596582892966444e-07,
+            "velocity_mse_m2_s2": 0.00011679311012343677,
+            "node_count": 154
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 7.391100613865387e-07,
+            "velocity_mse_m2_s2": 0.00015368842269181002,
+            "node_count": 154
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 1.6058607059832573e-06,
+            "velocity_mse_m2_s2": 6.053944412701581e-05,
+            "node_count": 154
+          }
+        ],
+        "position_score": 0.348842083532523,
+        "velocity_score": 0.004123840461310716,
+        "joint_score": 0.17648296199691685
+      },
+      "scores_match": true,
+      "physics_windows": [
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9546573485593338
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9411286470547037
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8552531131706896
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8549586075291806
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9351451941143577
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9763473706773793
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9686465184811551
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9546573485593338
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9189021367208291
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6052462356038792
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6071347546961567
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7593312464761075
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9770398188669287
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9688393531103164
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9509076346060008
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9354598944263539
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8691025122150015
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.869119129635061
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9290019696017288
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9714029019540232
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9668432129579958
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9509076346060008
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9228455303799249
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6480166931253015
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9705095054055652
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9669533186995943
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9691885246955603
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9716918689605525
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9737920479711991
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9752719695529601
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9757987272076614
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9733644239623274
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9687968284200272
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9306367821281161
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9319664354382833
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9259810527766958
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9320701096057521
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9272002182190782
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9307142243886838
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        }
+      ],
+      "physics_match": true,
+      "passed": true
+    },
+    "OLD_G": {
+      "scores": {
+        "coverage_complete": true,
+        "cells": [
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 7.73658665531309e-08,
+            "velocity_mse_m2_s2": 4.272392483845316e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 1.4370214695497837e-07,
+            "velocity_mse_m2_s2": 0.00024254150245870668,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 2.5440193418240757e-07,
+            "velocity_mse_m2_s2": 0.00024337264616539124,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 1.5175684164227814e-07,
+            "velocity_mse_m2_s2": 8.305189968021514e-05,
+            "node_count": 62
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 3.150767673283425e-07,
+            "velocity_mse_m2_s2": 0.0006937310050659272,
+            "node_count": 62
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 5.740906028937333e-07,
+            "velocity_mse_m2_s2": 0.000686952590068238,
+            "node_count": 62
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 3.846023303180918e-08,
+            "velocity_mse_m2_s2": 5.166672210990193e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 9.996934550876381e-08,
+            "velocity_mse_m2_s2": 9.345688520714686e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 1.7659028634839339e-07,
+            "velocity_mse_m2_s2": 4.806851615867369e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 1.1349294646990684e-07,
+            "velocity_mse_m2_s2": 0.00017853855597828398,
+            "node_count": 43
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 3.009032213872443e-07,
+            "velocity_mse_m2_s2": 0.000325680601225003,
+            "node_count": 43
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 4.5973322248371917e-07,
+            "velocity_mse_m2_s2": 8.817383658266627e-05,
+            "node_count": 43
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 7.407932855805637e-10,
+            "velocity_mse_m2_s2": 8.3704015409839e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 3.804135546762559e-10,
+            "velocity_mse_m2_s2": 8.61997057796542e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 4.893007433993984e-10,
+            "velocity_mse_m2_s2": 6.470089229795122e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 1.229908178513095e-09,
+            "velocity_mse_m2_s2": 1.098287356693713e-05,
+            "node_count": 39
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 4.62032433276039e-10,
+            "velocity_mse_m2_s2": 1.035262085862556e-05,
+            "node_count": 39
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 4.319624855680869e-10,
+            "velocity_mse_m2_s2": 9.069141343986138e-06,
+            "node_count": 39
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 4.513070034415169e-08,
+            "velocity_mse_m2_s2": 4.858535122305049e-05,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 7.020899879437893e-08,
+            "velocity_mse_m2_s2": 8.049619613099514e-05,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 3.8468286796390134e-08,
+            "velocity_mse_m2_s2": 3.0368980504504955e-05,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 9.209388256837286e-08,
+            "velocity_mse_m2_s2": 0.00010563237509808207,
+            "node_count": 154
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 1.5079647509386483e-07,
+            "velocity_mse_m2_s2": 0.00022659939234330936,
+            "node_count": 154
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 8.255980785798121e-08,
+            "velocity_mse_m2_s2": 7.111246949213878e-05,
+            "node_count": 154
+          }
+        ],
+        "position_score": 0.13285566570503585,
+        "velocity_score": 0.014144243947704088,
+        "joint_score": 0.07349995482636996
+      },
+      "scores_match": true,
+      "physics_windows": [
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998312
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9063057710242767
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8521760627125722
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8517952546790828
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9181337829867902
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9984734362889305
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9982814107523242
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998312
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8175074719813384
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6052462356038792
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6071347546961567
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7593312464761075
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9953360825040595
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9973879660228135
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998312
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8887083905378608
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8486930979453834
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8668695237061573
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9300433701229291
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9978772525947306
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9991336308043198
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998312
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.823966954908884
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6480166931253015
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9969907926356221
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.998521704591587
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998312
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998315
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998226
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.999999999999849
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998367
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998401
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998117
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9084158750328787
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9325867817579708
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9028432873328269
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8941872922742582
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8401434451519821
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9084218195051302
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        }
+      ],
+      "physics_match": true,
+      "passed": true
+    },
+    "OLD_G0": {
+      "scores": {
+        "coverage_complete": true,
+        "cells": [
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 7.610377782549763e-08,
+            "velocity_mse_m2_s2": 4.353778696616512e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 1.351958740487381e-07,
+            "velocity_mse_m2_s2": 0.00024279312998978406,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 2.4959898806134455e-07,
+            "velocity_mse_m2_s2": 5.110845039617758e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 1.500858244842564e-07,
+            "velocity_mse_m2_s2": 8.246866147394601e-05,
+            "node_count": 62
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 2.938536380991952e-07,
+            "velocity_mse_m2_s2": 0.0006910528533452476,
+            "node_count": 62
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 5.346060607132897e-07,
+            "velocity_mse_m2_s2": 7.717374396905756e-05,
+            "node_count": 62
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 3.896013804565124e-08,
+            "velocity_mse_m2_s2": 5.2012439768315353e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 9.944629141084731e-08,
+            "velocity_mse_m2_s2": 9.437700636201464e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 1.7419442060796014e-07,
+            "velocity_mse_m2_s2": 4.909626280007434e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 1.1483075040615642e-07,
+            "velocity_mse_m2_s2": 0.00017967966786346326,
+            "node_count": 43
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 2.9683858032097317e-07,
+            "velocity_mse_m2_s2": 0.00032856611145371716,
+            "node_count": 43
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 4.519473600768256e-07,
+            "velocity_mse_m2_s2": 8.909370857979545e-05,
+            "node_count": 43
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 7.410497837006794e-10,
+            "velocity_mse_m2_s2": 8.365461730198447e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 3.820079950684233e-10,
+            "velocity_mse_m2_s2": 8.619902293710213e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 4.890030696514976e-10,
+            "velocity_mse_m2_s2": 6.470689160720715e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 1.2324137624512233e-09,
+            "velocity_mse_m2_s2": 1.0975618325569166e-05,
+            "node_count": 39
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 4.633682899535785e-10,
+            "velocity_mse_m2_s2": 1.035037713978264e-05,
+            "node_count": 39
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 4.3136988218271107e-10,
+            "velocity_mse_m2_s2": 9.069784794900553e-06,
+            "node_count": 39
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 4.500698340058908e-08,
+            "velocity_mse_m2_s2": 4.847513341429046e-05,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 6.694715475735519e-08,
+            "velocity_mse_m2_s2": 8.108404135607945e-05,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 3.817631240930115e-08,
+            "velocity_mse_m2_s2": 3.026707031381303e-05,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 9.270397996676662e-08,
+            "velocity_mse_m2_s2": 0.00010730398869517285,
+            "node_count": 154
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 1.4523062903482355e-07,
+            "velocity_mse_m2_s2": 0.00022856704817964538,
+            "node_count": 154
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 8.271985081419163e-08,
+            "velocity_mse_m2_s2": 7.070905114201458e-05,
+            "node_count": 154
+          }
+        ],
+        "position_score": 0.1287577428027821,
+        "velocity_score": 0.01083840828964023,
+        "joint_score": 0.06979807554621116
+      },
+      "scores_match": true,
+      "physics_windows": [
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998312
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.907910697628594
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8523024994958059
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8519186789248908
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9183702723701925
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9984734362889305
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9982814107523242
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998312
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.818902609894004
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6052462356038792
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6071347546961567
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7593312464761075
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9953547059639417
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9973879660228135
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998312
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8901374575389506
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8462268768469904
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8665626182242764
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9296757215795604
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9977678661243954
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9991242211282824
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998312
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.821147736638437
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6480166931253015
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9969698401868576
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9985145738987006
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998312
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998315
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998226
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.999999999999849
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998367
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998401
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998117
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.909184350086687
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9325867817579708
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.904437531441613
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8937903237546455
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8445415733011835
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.909207931966273
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6492514288824074
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7854859788797769
+          },
+          "matches": true
+        }
+      ],
+      "physics_match": true,
+      "passed": true
+    },
+    "CV": {
+      "scores": {
+        "coverage_complete": true,
+        "cells": [
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 3.0041967016251314e-10,
+            "velocity_mse_m2_s2": 1.4167335659386967e-07,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 1.1671485705646478e-09,
+            "velocity_mse_m2_s2": 7.392794565171566e-08,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 4.862796599291666e-09,
+            "velocity_mse_m2_s2": 1.1647884644545058e-07,
+            "node_count": 210
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 3.008812058566248e-10,
+            "velocity_mse_m2_s2": 5.4587793740140085e-08,
+            "node_count": 62
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 1.0626545421014761e-09,
+            "velocity_mse_m2_s2": 8.183674837267924e-08,
+            "node_count": 62
+          },
+          {
+            "phase": "hold",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 4.333087140037336e-09,
+            "velocity_mse_m2_s2": 8.481493574881515e-08,
+            "node_count": 62
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 3.4913516377870162e-09,
+            "velocity_mse_m2_s2": 1.3913038325887828e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 1.232915678988478e-08,
+            "velocity_mse_m2_s2": 1.1276165246832075e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 5.313091031705921e-08,
+            "velocity_mse_m2_s2": 3.115479295254428e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 2.7433831866454352e-09,
+            "velocity_mse_m2_s2": 9.423061704297911e-07,
+            "node_count": 43
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 1.161526300698099e-08,
+            "velocity_mse_m2_s2": 1.7303076862094167e-06,
+            "node_count": 43
+          },
+          {
+            "phase": "press",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 6.417213968976332e-08,
+            "velocity_mse_m2_s2": 7.3619114468549e-06,
+            "node_count": 43
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 2.2643488955683084e-08,
+            "velocity_mse_m2_s2": 2.58104993240869e-05,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 9.48316203026027e-08,
+            "velocity_mse_m2_s2": 6.66362052235544e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 3.682753816886525e-07,
+            "velocity_mse_m2_s2": 5.8149956113412675e-06,
+            "node_count": 210
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 2.1846202412514248e-08,
+            "velocity_mse_m2_s2": 3.080187229778898e-05,
+            "node_count": 39
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 9.223058054330287e-08,
+            "velocity_mse_m2_s2": 7.3697201761811535e-06,
+            "node_count": 39
+          },
+          {
+            "phase": "recover",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 3.60848325484357e-07,
+            "velocity_mse_m2_s2": 4.495984822678902e-06,
+            "node_count": 39
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 5,
+            "position_mse_m2": 3.907857685025766e-08,
+            "velocity_mse_m2_s2": 4.243861784051384e-05,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 10,
+            "position_mse_m2": 2.2716203462730415e-07,
+            "velocity_mse_m2_s2": 0.0001069934259610671,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "active",
+            "horizon": 20,
+            "position_mse_m2": 1.4605029151703802e-06,
+            "velocity_mse_m2_s2": 6.354571190820925e-05,
+            "node_count": 630
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 5,
+            "position_mse_m2": 5.98172952859941e-08,
+            "velocity_mse_m2_s2": 0.00010202414644181315,
+            "node_count": 154
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 10,
+            "position_mse_m2": 5.083849733015765e-07,
+            "velocity_mse_m2_s2": 0.0003368554780752063,
+            "node_count": 154
+          },
+          {
+            "phase": "release",
+            "region": "contact_neighborhood",
+            "horizon": 20,
+            "position_mse_m2": 4.110923096082072e-06,
+            "velocity_mse_m2_s2": 0.00016187435056673623,
+            "node_count": 154
+          }
+        ],
+        "position_score": 0.3135855701275347,
+        "velocity_score": 0.003795461117210632,
+        "joint_score": 0.15869051562237266
+      },
+      "scores_match": true,
+      "physics_windows": [
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998312
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.873539442822433
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8539427038474643
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8549586075291806
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9303436907817264
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9497346758762841
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_shallow",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9865010053686887
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998312
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7015396323088438
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6051368783814774
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6071347546961567
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7593312464761075
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9312978450073051
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "center_deep",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9749288881605528
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998312
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8838069052174844
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8685333112002159
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8686409480362725
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.8883113089946083
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9379825709437366
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_shallow",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.978995003711181
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998312
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7410519673064805
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6424311793497953
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6449414760301503
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6516303348876673
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9162578593197832
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "left_deep",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9758028891088161
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 20,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998312
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 70,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998315
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 110,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998226
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 140,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.999999999999849
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 150,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998367
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 170,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998401
+          },
+          "matches": true
+        },
+        {
+          "kind": "ordinary",
+          "trajectory": "no_contact",
+          "start": 210,
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.9999999999998117
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7410519673064805
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7410519673064805
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7410519673064805
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7410519673064805
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7410519673064805
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 70,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.7410519673064805
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6424311793497953
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6424311793497953
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6424311793497953
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6424311793497953
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6424311793497953
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 110,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6424311793497953
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "base",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6516303348876673
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "detach",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6516303348876673
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "shift_left",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6516303348876673
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "shift_right",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6516303348876673
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "deeper",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6516303348876673
+          },
+          "matches": true
+        },
+        {
+          "kind": "intervention",
+          "frame": 150,
+          "variant": "faster_down",
+          "independent": {
+            "eligible": true,
+            "inverted_states": 0,
+            "nonfinite_states": 0,
+            "fixed_boundary_violating_states": 0,
+            "minimum_volume_ratio": 0.6516303348876673
+          },
+          "matches": true
+        }
+      ],
+      "physics_match": true,
+      "passed": true
+    }
+  },
+  "changed_frozen_files": {
+    "source_hashes": [
+      "scripts/run_unified_dynamics.py"
+    ],
+    "data_hashes": [],
+    "historical_report_hashes": []
+  },
+  "only_documented_evaluation_dispatch_and_continuation_fix": true,
+  "all_training_weights_unchanged_during_evaluation_fix": true,
+  "all_available_scores_and_physics_match": true,
+  "failed_training_not_excluded": [
+    {
+      "variant": "G",
+      "status": "algorithm_failure",
+      "attempt": 1,
+      "exception": "ValueError",
+      "error": "This pilot requires an exterior sphere center",
+      "traceback": "Traceback (most recent call last):\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/scripts/run_unified_dynamics.py\", line 296, in worker\n    result[\"training\"] = train(\n                         ~~~~~^\n        model, path, data, windows, objects[1], config, schedules, directory, deadline\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/scripts/unified_dynamics_training.py\", line 126, in train\n    branch, grid, minimum, inverted = window_loss(\n                                      ~~~~~~~~~~~^\n        path,\n        ^^^^^\n    ...<5 lines>...\n        deadline,\n        ^^^^^^^^^\n    )\n    ^\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/scripts/unified_dynamics_training.py\", line 65, in window_loss\n    x, v = path.step(x, v, robots)\n           ~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/src/contact_gwm/unified_dynamics.py\", line 239, in step\n    context, gates, features, physical, current = self.inputs(x, v, tools)\n                                                  ~~~~~~~~~~~^^^^^^^^^^^^^\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/src/contact_gwm/unified_dynamics.py\", line 197, in inputs\n    contacts, forces = self.conditions.condition(detached, robot, self.method)\n                       ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/src/contact_gwm/repaired_contact_pipeline.py\", line 136, in condition\n    query = self.surface.query(\n        state.centers,\n    ...<3 lines>...\n        self.legacy.config[\"sphere_radius_m\"],\n    )\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/src/contact_gwm/continuous_contact_surface.py\", line 140, in query\n    raise ValueError(\"This pilot requires an exterior sphere center\")\nValueError: This pilot requires an exterior sphere center\n",
+      "elapsed_seconds": 14.705346457994892
+    }
+  ],
+  "independent_test_verified": false
+}

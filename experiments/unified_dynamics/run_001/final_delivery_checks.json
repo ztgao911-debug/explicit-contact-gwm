@@ -1,0 +1,17 @@
+{
+  "budget_file_sha256_unchanged_by_bootstrap": "ecafb959d0f507892242066399eb65df0fbb297f51fc6455d61629b310157d6e",
+  "large_artifacts_ignored": 35,
+  "csv_line_endings_normalized_without_parsed_row_change": 26,
+  "software_tests": 253,
+  "ruff_passed": true,
+  "training_attempts": 4,
+  "training_restarts": 0,
+  "evaluation_technical_repairs": 1,
+  "all_original_weight_hashes_preserved": true,
+  "within_original_7200_second_budget": true,
+  "elapsed_including_postprocessing_seconds": 2458.3772859573364,
+  "new_model_dynamics_passed": false,
+  "independent_test_verified": false,
+  "git_branch": "research/unified-dynamics",
+  "published": false
+}

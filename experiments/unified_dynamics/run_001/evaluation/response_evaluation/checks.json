@@ -1,0 +1,884 @@
+[
+  {
+    "frame": 70,
+    "variant": "base",
+    "method": "NEW_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "base",
+    "method": "NEW_M",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "base",
+    "method": "NEW_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "base",
+    "method": "OLD_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "base",
+    "method": "OLD_G",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "base",
+    "method": "OLD_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "base",
+    "method": "CV",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "detach",
+    "method": "NEW_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "detach",
+    "method": "NEW_M",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "detach",
+    "method": "NEW_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "detach",
+    "method": "OLD_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "detach",
+    "method": "OLD_G",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "detach",
+    "method": "OLD_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "detach",
+    "method": "CV",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "shift_left",
+    "method": "NEW_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "shift_left",
+    "method": "NEW_M",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "shift_left",
+    "method": "NEW_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "shift_left",
+    "method": "OLD_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "shift_left",
+    "method": "OLD_G",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "shift_left",
+    "method": "OLD_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "shift_left",
+    "method": "CV",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "shift_right",
+    "method": "NEW_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "shift_right",
+    "method": "NEW_M",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "shift_right",
+    "method": "NEW_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "shift_right",
+    "method": "OLD_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "shift_right",
+    "method": "OLD_G",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "shift_right",
+    "method": "OLD_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "shift_right",
+    "method": "CV",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "deeper",
+    "method": "NEW_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "deeper",
+    "method": "NEW_M",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "deeper",
+    "method": "NEW_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "deeper",
+    "method": "OLD_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "deeper",
+    "method": "OLD_G",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "deeper",
+    "method": "OLD_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "deeper",
+    "method": "CV",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "faster_down",
+    "method": "NEW_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "faster_down",
+    "method": "NEW_M",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "faster_down",
+    "method": "NEW_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "faster_down",
+    "method": "OLD_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "faster_down",
+    "method": "OLD_G",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "faster_down",
+    "method": "OLD_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 70,
+    "variant": "faster_down",
+    "method": "CV",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "base",
+    "method": "NEW_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "base",
+    "method": "NEW_M",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "base",
+    "method": "NEW_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "base",
+    "method": "OLD_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "base",
+    "method": "OLD_G",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "base",
+    "method": "OLD_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "base",
+    "method": "CV",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "detach",
+    "method": "NEW_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "detach",
+    "method": "NEW_M",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "detach",
+    "method": "NEW_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "detach",
+    "method": "OLD_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "detach",
+    "method": "OLD_G",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "detach",
+    "method": "OLD_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "detach",
+    "method": "CV",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "shift_left",
+    "method": "NEW_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "shift_left",
+    "method": "NEW_M",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "shift_left",
+    "method": "NEW_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "shift_left",
+    "method": "OLD_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "shift_left",
+    "method": "OLD_G",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "shift_left",
+    "method": "OLD_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "shift_left",
+    "method": "CV",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "shift_right",
+    "method": "NEW_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "shift_right",
+    "method": "NEW_M",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "shift_right",
+    "method": "NEW_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "shift_right",
+    "method": "OLD_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "shift_right",
+    "method": "OLD_G",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "shift_right",
+    "method": "OLD_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "shift_right",
+    "method": "CV",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "deeper",
+    "method": "NEW_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "deeper",
+    "method": "NEW_M",
+    "completed_steps": 20,
+    "inverted_states": 3
+  },
+  {
+    "frame": 110,
+    "variant": "deeper",
+    "method": "NEW_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "deeper",
+    "method": "OLD_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "deeper",
+    "method": "OLD_G",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "deeper",
+    "method": "OLD_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "deeper",
+    "method": "CV",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "faster_down",
+    "method": "NEW_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "faster_down",
+    "method": "NEW_M",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "faster_down",
+    "method": "NEW_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "faster_down",
+    "method": "OLD_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "faster_down",
+    "method": "OLD_G",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "faster_down",
+    "method": "OLD_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 110,
+    "variant": "faster_down",
+    "method": "CV",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "base",
+    "method": "NEW_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "base",
+    "method": "NEW_M",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "base",
+    "method": "NEW_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "base",
+    "method": "OLD_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "base",
+    "method": "OLD_G",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "base",
+    "method": "OLD_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "base",
+    "method": "CV",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "detach",
+    "method": "NEW_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "detach",
+    "method": "NEW_M",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "detach",
+    "method": "NEW_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "detach",
+    "method": "OLD_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "detach",
+    "method": "OLD_G",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "detach",
+    "method": "OLD_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "detach",
+    "method": "CV",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "shift_left",
+    "method": "NEW_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "shift_left",
+    "method": "NEW_M",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "shift_left",
+    "method": "NEW_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "shift_left",
+    "method": "OLD_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "shift_left",
+    "method": "OLD_G",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "shift_left",
+    "method": "OLD_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "shift_left",
+    "method": "CV",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "shift_right",
+    "method": "NEW_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "shift_right",
+    "method": "NEW_M",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "shift_right",
+    "method": "NEW_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "shift_right",
+    "method": "OLD_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "shift_right",
+    "method": "OLD_G",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "shift_right",
+    "method": "OLD_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "shift_right",
+    "method": "CV",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "deeper",
+    "method": "NEW_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "deeper",
+    "method": "NEW_M",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "deeper",
+    "method": "NEW_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "deeper",
+    "method": "OLD_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "deeper",
+    "method": "OLD_G",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "deeper",
+    "method": "OLD_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "deeper",
+    "method": "CV",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "faster_down",
+    "method": "NEW_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "faster_down",
+    "method": "NEW_M",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "faster_down",
+    "method": "NEW_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "faster_down",
+    "method": "OLD_RAW",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "faster_down",
+    "method": "OLD_G",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "faster_down",
+    "method": "OLD_G0",
+    "completed_steps": 20,
+    "inverted_states": 0
+  },
+  {
+    "frame": 150,
+    "variant": "faster_down",
+    "method": "CV",
+    "completed_steps": 20,
+    "inverted_states": 0
+  }
+]
