@@ -1,0 +1,84 @@
+{
+  "arms": [
+    "Base",
+    "V",
+    "R",
+    "VR"
+  ],
+  "seed": 7,
+  "updates_each": 2000,
+  "batch_size": 16,
+  "horizon": 3,
+  "model": {
+    "hidden_dim": 128,
+    "dt": 0.01,
+    "contact_sigma": 0.02,
+    "max_position_residual": 0.016,
+    "max_velocity_increment": 1.6,
+    "autonomous": true
+  },
+  "training": {
+    "updates": 2000,
+    "batch_size": 16,
+    "validation_interval": 50,
+    "minimum_learning_rate_fraction": 0.01,
+    "gradient_clip": 1.0,
+    "loss_multiplier": 100.0,
+    "position_loss_unit_m": 0.001,
+    "velocity_loss_unit_m_s": 0.1,
+    "neighborhood_weight": 0.5,
+    "branch_absolute_weight": 1.0,
+    "paired_response_weight": 1.0,
+    "milestone_updates": [
+      0,
+      200,
+      500,
+      1000,
+      2000
+    ]
+  },
+  "velocity_channels": {
+    "order": [
+      "signed_normal",
+      "tangent_world_x",
+      "tangent_world_y",
+      "tangent_world_z"
+    ],
+    "position_in_context": [
+      36,
+      37,
+      38,
+      39
+    ],
+    "velocity_unit_m_s": 0.05,
+    "material_interpolation": "current_surface_face_barycentric",
+    "gradient": "frozen_geometry_normals_barycentrics_attached_current_node_velocity",
+    "spatial_encoding_columns_in_first_layer": [
+      40,
+      58
+    ]
+  },
+  "response_units": {
+    "source": "all_90_central_initial_pairs_native_labels_only",
+    "type_order": [
+      "detach",
+      "shift_left",
+      "shift_right",
+      "deeper",
+      "faster_down"
+    ],
+    "position_rule": "vector_RMS_over_all_free_nodes_and_samples_per_type",
+    "velocity_rule": "vector_RMS_over_all_free_nodes_and_samples_per_type",
+    "minimum_position_m": 1e-06,
+    "minimum_velocity_m_s": 0.0001,
+    "pair_coefficient": 1.0,
+    "direction_loss": false
+  },
+  "parameter_count_each": 45836,
+  "unused_inherited_AB_fields": [
+    "experiments",
+    "comparison.variants",
+    "comparison.evaluation_methods"
+  ],
+  "consistency_loss_used": false
+}

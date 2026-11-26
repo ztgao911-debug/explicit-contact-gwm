@@ -1,0 +1,13 @@
+{
+  "arm": "Base",
+  "updates_completed": 2000,
+  "selected_step": 500,
+  "selection_score": 0.16675600411539285,
+  "elapsed_seconds": 311.77112666598987,
+  "clipped_updates": 2000,
+  "clipped_fraction": 1.0,
+  "finite_gradients": true,
+  "consistency_loss_used": false,
+  "pair_normalized": false,
+  "conditioner_calls": 102150
+}

@@ -1,0 +1,22 @@
+{
+  "pytest": {
+    "command": ".venv/bin/python -m pytest",
+    "passed": 259,
+    "failed": 0,
+    "elapsed_seconds": 6.17
+  },
+  "ruff": {
+    "command": ".venv/bin/python -m ruff check .",
+    "passed": true
+  },
+  "new_tests": 6,
+  "future_label_poison_prediction_unchanged": true,
+  "future_defect_argument_rejected": true,
+  "calibrated_loss_zero_on_true_endpoints": true,
+  "both_output_heads_receive_finite_nonzero_coupled_gradients": true,
+  "observer_forward_and_original_forward_bitwise_equal": true,
+  "bottom_fixed_during_training_and_prediction": true,
+  "twenty_step_reloads_bitwise_equal": true,
+  "independent_contact_metric_checks": 12,
+  "independent_test_verified": false
+}

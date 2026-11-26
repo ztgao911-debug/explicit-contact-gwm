@@ -1,0 +1,185 @@
+{
+  "checks": [
+    {
+      "stage": "selected",
+      "method": "Base",
+      "region": "active",
+      "frames": 183,
+      "position_rmse_um": 103.6967927920558,
+      "velocity_rmse_mm_s": 11.260568044166538,
+      "matches": true
+    },
+    {
+      "stage": "selected",
+      "method": "Base",
+      "region": "contact_neighborhood",
+      "frames": 183,
+      "position_rmse_um": 159.91920625838296,
+      "velocity_rmse_mm_s": 18.05172756963113,
+      "matches": true
+    },
+    {
+      "stage": "selected",
+      "method": "V",
+      "region": "active",
+      "frames": 183,
+      "position_rmse_um": 108.47331230720765,
+      "velocity_rmse_mm_s": 11.948204156693105,
+      "matches": true
+    },
+    {
+      "stage": "selected",
+      "method": "V",
+      "region": "contact_neighborhood",
+      "frames": 183,
+      "position_rmse_um": 173.29833355624913,
+      "velocity_rmse_mm_s": 19.281895435683847,
+      "matches": true
+    },
+    {
+      "stage": "selected",
+      "method": "R",
+      "region": "active",
+      "frames": 183,
+      "position_rmse_um": 124.58671986160866,
+      "velocity_rmse_mm_s": 18.201957087872856,
+      "matches": true
+    },
+    {
+      "stage": "selected",
+      "method": "R",
+      "region": "contact_neighborhood",
+      "frames": 183,
+      "position_rmse_um": 160.6007818726252,
+      "velocity_rmse_mm_s": 25.144644696991293,
+      "matches": true
+    },
+    {
+      "stage": "selected",
+      "method": "VR",
+      "region": "active",
+      "frames": 183,
+      "position_rmse_um": 127.19343475381571,
+      "velocity_rmse_mm_s": 18.608933254925706,
+      "matches": true
+    },
+    {
+      "stage": "selected",
+      "method": "VR",
+      "region": "contact_neighborhood",
+      "frames": 183,
+      "position_rmse_um": 171.56234673085723,
+      "velocity_rmse_mm_s": 26.74075176626418,
+      "matches": true
+    },
+    {
+      "stage": "selected",
+      "method": "CV",
+      "region": "active",
+      "frames": 183,
+      "position_rmse_um": 13.335690723260925,
+      "velocity_rmse_mm_s": 2.1668868167990687,
+      "matches": true
+    },
+    {
+      "stage": "selected",
+      "method": "CV",
+      "region": "contact_neighborhood",
+      "frames": 183,
+      "position_rmse_um": 20.08582098452345,
+      "velocity_rmse_mm_s": 3.246563732862239,
+      "matches": true
+    },
+    {
+      "stage": "exact_2000",
+      "method": "Base",
+      "region": "active",
+      "frames": 183,
+      "position_rmse_um": 226.327399899315,
+      "velocity_rmse_mm_s": 26.53613251026478,
+      "matches": true
+    },
+    {
+      "stage": "exact_2000",
+      "method": "Base",
+      "region": "contact_neighborhood",
+      "frames": 183,
+      "position_rmse_um": 341.3621742661517,
+      "velocity_rmse_mm_s": 42.65913544936029,
+      "matches": true
+    },
+    {
+      "stage": "exact_2000",
+      "method": "V",
+      "region": "active",
+      "frames": 183,
+      "position_rmse_um": 243.35910952164218,
+      "velocity_rmse_mm_s": 30.54320935356884,
+      "matches": true
+    },
+    {
+      "stage": "exact_2000",
+      "method": "V",
+      "region": "contact_neighborhood",
+      "frames": 183,
+      "position_rmse_um": 381.3387440623121,
+      "velocity_rmse_mm_s": 50.617899861894095,
+      "matches": true
+    },
+    {
+      "stage": "exact_2000",
+      "method": "R",
+      "region": "active",
+      "frames": 183,
+      "position_rmse_um": 124.59012421593471,
+      "velocity_rmse_mm_s": 18.153014481767993,
+      "matches": true
+    },
+    {
+      "stage": "exact_2000",
+      "method": "R",
+      "region": "contact_neighborhood",
+      "frames": 183,
+      "position_rmse_um": 159.68167734564858,
+      "velocity_rmse_mm_s": 24.978004948839477,
+      "matches": true
+    },
+    {
+      "stage": "exact_2000",
+      "method": "VR",
+      "region": "active",
+      "frames": 183,
+      "position_rmse_um": 126.85628246637259,
+      "velocity_rmse_mm_s": 18.481851811787163,
+      "matches": true
+    },
+    {
+      "stage": "exact_2000",
+      "method": "VR",
+      "region": "contact_neighborhood",
+      "frames": 183,
+      "position_rmse_um": 169.32903554394724,
+      "velocity_rmse_mm_s": 26.37082052383603,
+      "matches": true
+    },
+    {
+      "stage": "exact_2000",
+      "method": "CV",
+      "region": "active",
+      "frames": 183,
+      "position_rmse_um": 13.335690723260925,
+      "velocity_rmse_mm_s": 2.1668868167990687,
+      "matches": true
+    },
+    {
+      "stage": "exact_2000",
+      "method": "CV",
+      "region": "contact_neighborhood",
+      "frames": 183,
+      "position_rmse_um": 20.08582098452345,
+      "velocity_rmse_mm_s": 3.246563732862239,
+      "matches": true
+    }
+  ],
+  "all_match": true
+}

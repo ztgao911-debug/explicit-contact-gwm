@@ -1,0 +1,13 @@
+{
+  "arm": "V",
+  "updates_completed": 2000,
+  "selected_step": 500,
+  "selection_score": 0.1665027731615728,
+  "elapsed_seconds": 320.23714275000384,
+  "clipped_updates": 2000,
+  "clipped_fraction": 1.0,
+  "finite_gradients": true,
+  "consistency_loss_used": false,
+  "pair_normalized": false,
+  "conditioner_calls": 102150
+}

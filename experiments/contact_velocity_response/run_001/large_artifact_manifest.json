@@ -1,0 +1,425 @@
+{
+  "ignored_large_artifacts": {
+    "outputs/contact_velocity_response/run_001/shared_schedule.npz": {
+      "sha256": "cc45c3dc21c260f81ef7d2d8d25efeedd187982d7462acf464a1504069cf09a1",
+      "bytes": 264773
+    },
+    "outputs/contact_velocity_response/run_001/common_initial_weights.pt": {
+      "sha256": "6543489d9ea59f3d9d2ca5aad402f2d0eaa628e2d4e5ea7b7d338e43e556caed",
+      "bytes": 205489
+    },
+    "outputs/contact_velocity_response/run_001/response_units.npz": {
+      "sha256": "104c26d58f26d199d0f8c50f2faebf25dae56d0af59e7eb27482208c8c088487",
+      "bytes": 709
+    },
+    "outputs/contact_velocity_response/run_001/caches/zero_ordinary_train.npz": {
+      "sha256": "d6689f3ef4f75a8598b37e4976554ad4e111bc413ff14ad31aa3366d888adc2b",
+      "bytes": 5315455
+    },
+    "outputs/contact_velocity_response/run_001/caches/velocity_ordinary_train.npz": {
+      "sha256": "ca6756ca02948befda09d1fa54c5a693d3db8b34d20af97c533af35d6c369c1c",
+      "bytes": 5685585
+    },
+    "outputs/contact_velocity_response/run_001/caches/velocity_branch_cache.npz": {
+      "sha256": "33a9dba627b8bda75b02c01502b0ffa53bcad3d8e43f6773b9e99e73f54876b0",
+      "bytes": 28999075
+    },
+    "outputs/contact_velocity_response/run_001/caches/zero_branch_cache.npz": {
+      "sha256": "2c2f5a7dbb2568818580d3f7528ffd71ab0c50f71624e8d8291a05dddfda288b",
+      "bytes": 26177548
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/ordinary/rollout_predictions.npz": {
+      "sha256": "c8a42f5a80d755efb0c1674fe28505c34d602315d4bebeb71f9a5a82ca5b36de",
+      "bytes": 10880750
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/ordinary/one_step_predictions.npz": {
+      "sha256": "2d99c9f2f908cb1706ffcd8047f61b6d1510f886b16c9286dfa15e094e19135a",
+      "bytes": 31806963
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/70_base_predictions.npz": {
+      "sha256": "4de24bd087bb0998f3df07e9c9a4a437b4c1e1d2930c144ef1c3d6ca8e6fa9a9",
+      "bytes": 387488
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/110_shift_right_predictions.npz": {
+      "sha256": "5a457bfa9c89fefa3e64eb5d1f5bbc42bbe00a3590b2b2c19aeaa060b498fe98",
+      "bytes": 380516
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/110_faster_down_predictions.npz": {
+      "sha256": "8ab9635370e3d397424de157934c9784ad5040b0ea97cad2dfc9847a079f4f59",
+      "bytes": 382129
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/150_masks.npz": {
+      "sha256": "2ac34b78f6c1659f6a2ad02d0185218402c334d95ed071691b54a3ac31b4e4f4",
+      "bytes": 866
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/70_shift_left_predictions.npz": {
+      "sha256": "5569cadb489b1eb9d36586ceb70260ef9c17c8da2e1d875fb102b2c0f11f64ec",
+      "bytes": 388311
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/70_shift_right_predictions.npz": {
+      "sha256": "c78ad2c2a766b384cd2c30dfb90ce9a7d7fd30544d4e3a3c462b3285bdbafb55",
+      "bytes": 396330
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/70_faster_down_predictions.npz": {
+      "sha256": "e3262026d0aabaa1277874253df59df8470e1b697bc4edfd64645509c4d2d94b",
+      "bytes": 387668
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/150_detach_predictions.npz": {
+      "sha256": "4c2a86deb71a786cca2338bfef0a1bda445ad5cce2d9f71174b0688829ef8321",
+      "bytes": 400271
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/150_base_predictions.npz": {
+      "sha256": "bc2022f19faaf56012a589bf73c9ab21aa6c287d5b7a7ab3fc89e22463c7e6ef",
+      "bytes": 399315
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/150_shift_right_predictions.npz": {
+      "sha256": "01122061db413b41c0f45b8330e3f26bb2690b53c24fb89492ee950d13241296",
+      "bytes": 390103
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/150_faster_down_predictions.npz": {
+      "sha256": "75dc1412ac7091b1f46ab30669a8d66d9cf09a51ffad316f66286883b1dc2d89",
+      "bytes": 398771
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/70_deeper_predictions.npz": {
+      "sha256": "3626652175a0b085ef70f95bcd2689a205486ab47b77beb6aa3bc243e9e90c37",
+      "bytes": 395038
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/150_shift_left_predictions.npz": {
+      "sha256": "8102bef805ee80c0627b77893e9b617df837b3f1c0c327902a740ad522db81e2",
+      "bytes": 395348
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/110_detach_predictions.npz": {
+      "sha256": "eb186ba3cb608c6216f7b99e4f490e7fd59b58cdc41628d6aae5a7afac83e4ee",
+      "bytes": 406604
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/150_deeper_predictions.npz": {
+      "sha256": "fa40e637aebabcce640df7b629397929eca9082c95d493709bb84deb58a2fe9e",
+      "bytes": 384740
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/70_detach_predictions.npz": {
+      "sha256": "5d55bb8164466d2732ec8de85d235feaef6a33600f67b5a8af8970fcd5a77b87",
+      "bytes": 400755
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/110_base_predictions.npz": {
+      "sha256": "f313efa2e50f652a64f60401c046fe2b218bbfc623f981ea55237404f366cd10",
+      "bytes": 382206
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/110_masks.npz": {
+      "sha256": "f1e7f7b95d2d0e05cc264e34bbac1cc3f45131db4eeddce10106595bbc3d8acc",
+      "bytes": 866
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/70_masks.npz": {
+      "sha256": "23513a15e17cf851a200f194dacff0f06e2b663b940a889396e7fa8b0ae3a894",
+      "bytes": 865
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/110_shift_left_predictions.npz": {
+      "sha256": "60ede4a895a6f5d15c6b1d8d572f49fa78705f76403e099e470a408535f2575a",
+      "bytes": 395606
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/exact_2000/response_evaluation/110_deeper_predictions.npz": {
+      "sha256": "bbfa16dd149a5b246252e991f9ccdda8ef7993c9613173295a08b5db912e510d",
+      "bytes": 370880
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/ordinary/rollout_predictions.npz": {
+      "sha256": "e16a39bf7087e652ad04bacfa39bd1c0da6f62c4190908285f091f11c0667494",
+      "bytes": 10808365
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/ordinary/one_step_predictions.npz": {
+      "sha256": "f260b510a9f3216178cecde4622999d830b651a4073d784ec732ff2df78e542d",
+      "bytes": 31801101
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/70_base_predictions.npz": {
+      "sha256": "23ec906d128f105386654e7e66f1d3fade45692b36e2bc35a7d059964c429b2a",
+      "bytes": 395842
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/110_shift_right_predictions.npz": {
+      "sha256": "fcea82da9e145bef0a2b12f792eec782ac9036d7ed998de9f3f3c7835cfcdcd2",
+      "bytes": 378779
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/110_faster_down_predictions.npz": {
+      "sha256": "adf841b3500a0c9fe402e4e34850a307d82f419821fb3ff82cdb748741c07d1c",
+      "bytes": 379040
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/150_masks.npz": {
+      "sha256": "2ac34b78f6c1659f6a2ad02d0185218402c334d95ed071691b54a3ac31b4e4f4",
+      "bytes": 866
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/70_shift_left_predictions.npz": {
+      "sha256": "e3457032075528e92bd6fd9bf0d6d1e0a2273976ec60d3492100c7de351633e6",
+      "bytes": 387048
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/70_shift_right_predictions.npz": {
+      "sha256": "099455ad64b5d3f35c396ef4d259503e4c6dea41532da905932535c1adec341e",
+      "bytes": 395232
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/70_faster_down_predictions.npz": {
+      "sha256": "6bbd1033b7ee907f1ebf6ca0272e0530bec505deaeb9f8c410822da370538d9f",
+      "bytes": 395890
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/150_detach_predictions.npz": {
+      "sha256": "53c2bccac6b85e0b5608ceddfc75c4160813e4de1bc3234d0d1ea2628d72f3a2",
+      "bytes": 397400
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/150_base_predictions.npz": {
+      "sha256": "cb82be91c79848a2864fcb1c9f8a6b94a8a694918d2f99aa988159d213f96447",
+      "bytes": 391847
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/150_shift_right_predictions.npz": {
+      "sha256": "46659dc51ea9d8dfc559d885cef15ecb41eecbc4ad3881409fc69ad4a5172484",
+      "bytes": 382188
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/150_faster_down_predictions.npz": {
+      "sha256": "a84ad2de740a1a905d74578c9efa2bf3d284e74e789fda3817caf718cf40ecfa",
+      "bytes": 391657
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/70_deeper_predictions.npz": {
+      "sha256": "122d6a26431cc7d200f3828b0d6e002372c2125f9d528fb7744f6908d1918b6c",
+      "bytes": 394393
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/150_shift_left_predictions.npz": {
+      "sha256": "15f2904147359cd4bfa7dc5b543d0bea71e1cbc68f1b8ad76244f786b26b967b",
+      "bytes": 398241
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/110_detach_predictions.npz": {
+      "sha256": "61bfab1aa048045322dff5b4af5ddf05db24e37c5f888b439b8f2194cfa009a6",
+      "bytes": 401674
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/150_deeper_predictions.npz": {
+      "sha256": "18eb9bdc82b6288a293ad8b7eabf3cdf0648dc15e3e3db30bc112c384e91d418",
+      "bytes": 374525
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/70_detach_predictions.npz": {
+      "sha256": "b65eb88d769b945a0cee2cd7e9565193cccf1b37e38e6baf955f1c7ebc329506",
+      "bytes": 397246
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/110_base_predictions.npz": {
+      "sha256": "624a1b9754b6a130cfed6d6b9a105013b2eb41cfb7c6a3e143ba759ff5d5c6bd",
+      "bytes": 379028
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/110_masks.npz": {
+      "sha256": "f1e7f7b95d2d0e05cc264e34bbac1cc3f45131db4eeddce10106595bbc3d8acc",
+      "bytes": 866
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/70_masks.npz": {
+      "sha256": "23513a15e17cf851a200f194dacff0f06e2b663b940a889396e7fa8b0ae3a894",
+      "bytes": 865
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/110_shift_left_predictions.npz": {
+      "sha256": "41be8af2c3c771dd8224ea13d7d6ee6c79969a6c39d321f67a6959c73a61d176",
+      "bytes": 385020
+    },
+    "outputs/contact_velocity_response/run_001/evaluation/selected/response_evaluation/110_deeper_predictions.npz": {
+      "sha256": "a6e165902af751eee8b999bbac246bcc7dd28d2c31066563200031f03c6ba5ab",
+      "bytes": 373167
+    },
+    "outputs/contact_velocity_response/run_001/train/Base/attempt_01/exact_1000.pt": {
+      "sha256": "3735c83666ed7b5d802958a998be0f09813538954adaa5bf72f99c60410d73e0",
+      "bytes": 204981
+    },
+    "outputs/contact_velocity_response/run_001/train/Base/attempt_01/prefix_0200.pt": {
+      "sha256": "5c66af81742d30d3c36e106bc432c83480f49e6fda6a09242ae50b9973eaab8d",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/Base/attempt_01/exact_2000.pt": {
+      "sha256": "92158616a14c5ed63135abaa47100311c9348560f0a285a8bd6996678cfbcade",
+      "bytes": 204981
+    },
+    "outputs/contact_velocity_response/run_001/train/Base/attempt_01/exact_0000.pt": {
+      "sha256": "b6f931413591497c3abda681cca376cc4617bd8c92500511ca03a60ad9fa7f78",
+      "bytes": 204981
+    },
+    "outputs/contact_velocity_response/run_001/train/Base/attempt_01/prefix_0500.pt": {
+      "sha256": "50b879bdf617e02b6cfbb6f2dd1ae43d81e602370767a3282bbf2964d1954d1d",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/Base/attempt_01/prefix_1000.pt": {
+      "sha256": "935d1f2ba7d0f1f2ae6fdeaeadbf2453532974271cb197be62505b24f3d248da",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/Base/attempt_01/selected_weights.pt": {
+      "sha256": "7f61b1f947219e485b856d4c0b04f5839738b9b582f6fe2d63e88bd29d096323",
+      "bytes": 205171
+    },
+    "outputs/contact_velocity_response/run_001/train/Base/attempt_01/exact_0200.pt": {
+      "sha256": "11b835514912b2c0f500a4ec4e0cbd6f8331ec164148da0bd85489fb3e631779",
+      "bytes": 204981
+    },
+    "outputs/contact_velocity_response/run_001/train/Base/attempt_01/checkpoint.pt": {
+      "sha256": "6a9dd75441840d9a569be4a03c1a74725a165f6270eeec4bcac77f3df3125ca9",
+      "bytes": 205301
+    },
+    "outputs/contact_velocity_response/run_001/train/Base/attempt_01/prefix_2000.pt": {
+      "sha256": "22aee612594f0f6d2a5cb9997e657e32c4c187d03e4df82b820763468c813f8b",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/Base/attempt_01/prefix_0000.pt": {
+      "sha256": "5c67e8468e8954fe54a9059c778fcc22289e79a4b5ad9b580ad836215f6a5fa5",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/Base/attempt_01/last_weights.pt": {
+      "sha256": "9ad9be6a860b7a8d9099eb07e2b546e4693389b767fd4aef4d0dd5333dc3534c",
+      "bytes": 205023
+    },
+    "outputs/contact_velocity_response/run_001/train/Base/attempt_01/exact_0500.pt": {
+      "sha256": "56b3af14aabcb3704e0b4f47672aad9ad04d4797041812101740698eacfa4b92",
+      "bytes": 204981
+    },
+    "outputs/contact_velocity_response/run_001/train/V/attempt_01/exact_1000.pt": {
+      "sha256": "928e51973c47912cb7e1d7aa006956fab81de7f099a9c7fef8904bf99a2c2325",
+      "bytes": 204981
+    },
+    "outputs/contact_velocity_response/run_001/train/V/attempt_01/prefix_0200.pt": {
+      "sha256": "8bdb77bfbc66cff261f52bf1f95c5830abf5dcd03404c16bc383079b83e7881e",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/V/attempt_01/exact_2000.pt": {
+      "sha256": "2ccc3a67f6e7d3af49155c48f0cacb66463f3ff065284137d2be2fb2ecaf4ee1",
+      "bytes": 204981
+    },
+    "outputs/contact_velocity_response/run_001/train/V/attempt_01/exact_0000.pt": {
+      "sha256": "b6f931413591497c3abda681cca376cc4617bd8c92500511ca03a60ad9fa7f78",
+      "bytes": 204981
+    },
+    "outputs/contact_velocity_response/run_001/train/V/attempt_01/prefix_0500.pt": {
+      "sha256": "89b9d31c585010f001019253d67b2e38a2810561d3bc78a3a0c5d5ee93c1d372",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/V/attempt_01/prefix_1000.pt": {
+      "sha256": "16e7dc27b74727d9beb85144e45517133a0cc7441c03b392d878bf10dc9246d7",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/V/attempt_01/selected_weights.pt": {
+      "sha256": "52656e7118429d95a0d636494689db1ca0dda6a1ade37c081f493a8fc01464fe",
+      "bytes": 205171
+    },
+    "outputs/contact_velocity_response/run_001/train/V/attempt_01/exact_0200.pt": {
+      "sha256": "50742405efa56d6b4e69d1ef1dd0ffa6b7f1f34f5d2d2cd71b34af5fb522c820",
+      "bytes": 204981
+    },
+    "outputs/contact_velocity_response/run_001/train/V/attempt_01/checkpoint.pt": {
+      "sha256": "c10d0ee28fb0b4c8f2cfde58c6ed61616e5fcb1cbd6288730c49cf0070d5c221",
+      "bytes": 205301
+    },
+    "outputs/contact_velocity_response/run_001/train/V/attempt_01/prefix_2000.pt": {
+      "sha256": "15ba53ed3e7eec48c94b19a71ad35fde650b79976f89516460edeac80a58146f",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/V/attempt_01/prefix_0000.pt": {
+      "sha256": "5c67e8468e8954fe54a9059c778fcc22289e79a4b5ad9b580ad836215f6a5fa5",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/V/attempt_01/last_weights.pt": {
+      "sha256": "3c96172382d3b2fc97684982d91ae1b92e30ce223a02dfbd8be63fd54bc5a092",
+      "bytes": 205023
+    },
+    "outputs/contact_velocity_response/run_001/train/V/attempt_01/exact_0500.pt": {
+      "sha256": "68ef10dbc7435d2f92d1e1e7123ecc4cc16c06f0385001b8121c4525b22b9b71",
+      "bytes": 204981
+    },
+    "outputs/contact_velocity_response/run_001/train/R/attempt_01/exact_1000.pt": {
+      "sha256": "d0386900102bd96b794532e005bb921b0018e36e4cbb7f42e5540ee22768010f",
+      "bytes": 204981
+    },
+    "outputs/contact_velocity_response/run_001/train/R/attempt_01/prefix_0200.pt": {
+      "sha256": "97a3ad766cc0ac2c726b53229a5ef126eea3ef70059553df98dde6817f0f7bcc",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/R/attempt_01/exact_2000.pt": {
+      "sha256": "0e12eb77a4966da82b1dbf1463f15fc1de6dd13e2424a7795a5e758e0c21b0f2",
+      "bytes": 204981
+    },
+    "outputs/contact_velocity_response/run_001/train/R/attempt_01/exact_0000.pt": {
+      "sha256": "b6f931413591497c3abda681cca376cc4617bd8c92500511ca03a60ad9fa7f78",
+      "bytes": 204981
+    },
+    "outputs/contact_velocity_response/run_001/train/R/attempt_01/prefix_0500.pt": {
+      "sha256": "df80fa11983fa65c703cfdfc8001d5d61419c7720cd741299ae5111702fcb562",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/R/attempt_01/prefix_1000.pt": {
+      "sha256": "fba569b4f6104eddff946efc0082c68020948be5874a75fb0f637b30717b922a",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/R/attempt_01/selected_weights.pt": {
+      "sha256": "5cde8e111245e3f32c86e16436cea5d94a347aa9ae17b02c63879f51ad022723",
+      "bytes": 205171
+    },
+    "outputs/contact_velocity_response/run_001/train/R/attempt_01/exact_0200.pt": {
+      "sha256": "2f610b4917eef3ccb9813042aac281bf8749c9a692507a30136fe047f9a37777",
+      "bytes": 204981
+    },
+    "outputs/contact_velocity_response/run_001/train/R/attempt_01/checkpoint.pt": {
+      "sha256": "69c857036520f66222a6adc8597cbb6975aa84f0ff4a45d580c7616417dc5d39",
+      "bytes": 205301
+    },
+    "outputs/contact_velocity_response/run_001/train/R/attempt_01/prefix_2000.pt": {
+      "sha256": "8adb4a3da6d2499cbea00e75ac482b695fd90af457dd6fc6648fac58556b0b19",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/R/attempt_01/prefix_0000.pt": {
+      "sha256": "5c67e8468e8954fe54a9059c778fcc22289e79a4b5ad9b580ad836215f6a5fa5",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/R/attempt_01/last_weights.pt": {
+      "sha256": "4097dd35dcd5ba156b0683c338c3a8122270dfeb010a834a2484314e8e0be3ad",
+      "bytes": 205023
+    },
+    "outputs/contact_velocity_response/run_001/train/R/attempt_01/exact_0500.pt": {
+      "sha256": "b99ad2be3fa0f2de64b8d1eea45d4eb514ef830b3f81151d9ff38595a99f7d70",
+      "bytes": 204981
+    },
+    "outputs/contact_velocity_response/run_001/train/VR/attempt_01/exact_1000.pt": {
+      "sha256": "9fa84103ffc2281197292c259902a1a79fec858553f18ad35e85bddc6ac3b757",
+      "bytes": 204981
+    },
+    "outputs/contact_velocity_response/run_001/train/VR/attempt_01/prefix_0200.pt": {
+      "sha256": "266ef42bcb0e0a914cb187a56671a560ce1e2f914dc38b6f894fdcd81aca0b99",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/VR/attempt_01/exact_2000.pt": {
+      "sha256": "901b37b3e4f281b8210cc3fb2885dbcdb661ccd1c14b39e98d3c1de0f5666437",
+      "bytes": 204981
+    },
+    "outputs/contact_velocity_response/run_001/train/VR/attempt_01/exact_0000.pt": {
+      "sha256": "b6f931413591497c3abda681cca376cc4617bd8c92500511ca03a60ad9fa7f78",
+      "bytes": 204981
+    },
+    "outputs/contact_velocity_response/run_001/train/VR/attempt_01/prefix_0500.pt": {
+      "sha256": "1100e69c4fcfe345bc3d95eef8b840029d4fcc4332a751d54e02d6407a6d6b00",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/VR/attempt_01/prefix_1000.pt": {
+      "sha256": "bedf448b77fd4bcd562e66c0c46297f2b6448d85ba92620a142aca60223ecad2",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/VR/attempt_01/selected_weights.pt": {
+      "sha256": "cefec08eb044a979fa1845374ae7987a9c990cd4033f848c04830ff646d53918",
+      "bytes": 205171
+    },
+    "outputs/contact_velocity_response/run_001/train/VR/attempt_01/exact_0200.pt": {
+      "sha256": "02ffbb403bc075b45e586aa9288497c424a7098e954b807248dc008e5fa579af",
+      "bytes": 204981
+    },
+    "outputs/contact_velocity_response/run_001/train/VR/attempt_01/checkpoint.pt": {
+      "sha256": "f189582440ce851dc3bb9e1b6d7e61b113aa0f07e8aab4f1b55917daa9d34893",
+      "bytes": 205301
+    },
+    "outputs/contact_velocity_response/run_001/train/VR/attempt_01/prefix_2000.pt": {
+      "sha256": "fc75e068c1200526c4fd9a87298beedd459559556d516bf3473a7c92c625eac9",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/VR/attempt_01/prefix_0000.pt": {
+      "sha256": "5c67e8468e8954fe54a9059c778fcc22289e79a4b5ad9b580ad836215f6a5fa5",
+      "bytes": 205066
+    },
+    "outputs/contact_velocity_response/run_001/train/VR/attempt_01/last_weights.pt": {
+      "sha256": "7e1ea937b3b509f12f178f01c18bd8376c97796c1185bffc116e86b6781b9505",
+      "bytes": 205023
+    },
+    "outputs/contact_velocity_response/run_001/train/VR/attempt_01/exact_0500.pt": {
+      "sha256": "204620b35db44fb86ec3a937c42ebed5916cabdb1ad2b094c82be0b2d35dfd9e",
+      "bytes": 204981
+    }
+  },
+  "total_bytes": 176654223
+}

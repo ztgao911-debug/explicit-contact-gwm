@@ -1,0 +1,12 @@
+{
+  "wall_start_epoch": 1795672017.5922072,
+  "budget_recorded_epoch": 1795672197.5922072,
+  "initial_read_allowance_seconds": 180,
+  "start_accounting_note": "Conservatively charge 180 seconds for initial read-only inspection before recording clock; all subsequent preparation included.",
+  "deadline_epoch": 1795679217.5922072,
+  "budget_seconds": 7200,
+  "maximum_trainings": 4,
+  "maximum_parallel_workers": 2,
+  "threads_per_worker": 1,
+  "seed": 7
+}

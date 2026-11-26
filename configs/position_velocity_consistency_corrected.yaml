@@ -1,0 +1,39 @@
+base_config: configs/ab_training_force.yaml
+report_directory: experiments/position_velocity_consistency/run_002
+output_directory: outputs/position_velocity_consistency/run_002
+parent_report: experiments/ab_training_force/run_001
+central_calibration: experiments/position_velocity_consistency/run_001/integration_calibration.json
+seed: 7
+condition: G
+arms: [original, consistent]
+maximum_trainings: 2
+maximum_parallel_workers: 2
+wall_clock_budget_seconds: 7200
+updates: 2000
+milestone_updates: [0, 200, 500, 1000, 2000]
+evaluation_stages: [selected, exact_2000]
+consistency:
+  approximation: endpoint_trapezoid_with_native_label_defect
+  weight: 1.0
+  dt_s: 0.01
+  loss_unit_m: 0.001
+  neighborhood_weight: 0.5
+  supervised_terms: [ordinary_current_state, each_autoregressive_interval]
+  pair_response_loss: unchanged
+  truth_defect: native_dx_minus_dt_half_times_current_plus_next_instantaneous_velocity
+  truth_defect_is_label_only: true
+  inference_update: unchanged_original_joint_state_map
+  claim_scope: calibrated_cross_supervision_not_hard_kinematics_or_identified_continuous_force_law
+  no_hyperparameter_search: true
+selection:
+  unchanged_five_step_joint_validation: true
+  include_step_zero: true
+  consistency_loss_in_selection: false
+acceptance:
+  common_physical_gate_required: true
+  contact_one_step: both_x_v_strictly_lower_in_active_and_ROI
+  faster_down: fewer_negative_cosines_no_increase_in_nonpositive_or_undefined_in_either_field_region
+  primary_response_horizon: 1
+  primary_response_starts: [70, 110, 150]
+  all_response_horizons: [1, 5, 10, 20]
+  independent_test_verified: false

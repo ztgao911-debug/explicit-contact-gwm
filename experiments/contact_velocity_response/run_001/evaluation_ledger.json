@@ -1,0 +1,524 @@
+[
+  {
+    "stage": "selected",
+    "status": "completed",
+    "per_method": {
+      "Base": {
+        "eligible": true,
+        "scores": {
+          "joint_score": 0.07349995482636996,
+          "position_score": 0.13285566570503585,
+          "velocity_score": 0.014144243947704088,
+          "coverage_complete": true,
+          "expected_cells": 24,
+          "observed_cells": 24,
+          "missing_cells": [],
+          "duplicate_cells": [],
+          "invalid_cells": [],
+          "position_unit_m": 0.001,
+          "velocity_unit_m_s": 0.1
+        },
+        "ordinary_physics": {
+          "eligible": true,
+          "expected_windows": 35,
+          "saved_windows": 35,
+          "missing_windows": 0,
+          "incomplete_or_invalid_windows": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "inverted_states": 0,
+          "inverted_windows": 0,
+          "minimum_volume_ratio": 0.6052462356038792,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        },
+        "intervention_physics": {
+          "eligible": true,
+          "expected_windows": 18,
+          "incomplete_or_invalid_windows": 0,
+          "inverted_windows": 0,
+          "inverted_states": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "minimum_volume_ratio": 0.6492514288824074
+        },
+        "inverted_states": 0,
+        "inverted_windows": 0,
+        "minimum_volume_ratio": 0.6052462356038792,
+        "ordinary_failures": [],
+        "intervention_failures": [],
+        "forward_contracts": {
+          "nonfinite_outputs": 0,
+          "max_fixed_increment_m": 0.0,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        }
+      },
+      "V": {
+        "eligible": true,
+        "scores": {
+          "joint_score": 0.06805474859654712,
+          "position_score": 0.12410242250155495,
+          "velocity_score": 0.012007074691539265,
+          "coverage_complete": true,
+          "expected_cells": 24,
+          "observed_cells": 24,
+          "missing_cells": [],
+          "duplicate_cells": [],
+          "invalid_cells": [],
+          "position_unit_m": 0.001,
+          "velocity_unit_m_s": 0.1
+        },
+        "ordinary_physics": {
+          "eligible": true,
+          "expected_windows": 35,
+          "saved_windows": 35,
+          "missing_windows": 0,
+          "incomplete_or_invalid_windows": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "inverted_states": 0,
+          "inverted_windows": 0,
+          "minimum_volume_ratio": 0.6052462356038792,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        },
+        "intervention_physics": {
+          "eligible": true,
+          "expected_windows": 18,
+          "incomplete_or_invalid_windows": 0,
+          "inverted_windows": 0,
+          "inverted_states": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "minimum_volume_ratio": 0.6492514288824074
+        },
+        "inverted_states": 0,
+        "inverted_windows": 0,
+        "minimum_volume_ratio": 0.6052462356038792,
+        "ordinary_failures": [],
+        "intervention_failures": [],
+        "forward_contracts": {
+          "nonfinite_outputs": 0,
+          "max_fixed_increment_m": 0.0,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        }
+      },
+      "R": {
+        "eligible": true,
+        "scores": {
+          "joint_score": 0.16621248950461956,
+          "position_score": 0.31371653387653176,
+          "velocity_score": 0.01870844513270736,
+          "coverage_complete": true,
+          "expected_cells": 24,
+          "observed_cells": 24,
+          "missing_cells": [],
+          "duplicate_cells": [],
+          "invalid_cells": [],
+          "position_unit_m": 0.001,
+          "velocity_unit_m_s": 0.1
+        },
+        "ordinary_physics": {
+          "eligible": true,
+          "expected_windows": 35,
+          "saved_windows": 35,
+          "missing_windows": 0,
+          "incomplete_or_invalid_windows": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "inverted_states": 0,
+          "inverted_windows": 0,
+          "minimum_volume_ratio": 0.6052462356038792,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        },
+        "intervention_physics": {
+          "eligible": true,
+          "expected_windows": 18,
+          "incomplete_or_invalid_windows": 0,
+          "inverted_windows": 0,
+          "inverted_states": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "minimum_volume_ratio": 0.6492514288824074
+        },
+        "inverted_states": 0,
+        "inverted_windows": 0,
+        "minimum_volume_ratio": 0.6052462356038792,
+        "ordinary_failures": [],
+        "intervention_failures": [],
+        "forward_contracts": {
+          "nonfinite_outputs": 0,
+          "max_fixed_increment_m": 0.0,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        }
+      },
+      "VR": {
+        "eligible": true,
+        "scores": {
+          "joint_score": 0.18044804396524866,
+          "position_score": 0.3290664965711414,
+          "velocity_score": 0.03182959135935594,
+          "coverage_complete": true,
+          "expected_cells": 24,
+          "observed_cells": 24,
+          "missing_cells": [],
+          "duplicate_cells": [],
+          "invalid_cells": [],
+          "position_unit_m": 0.001,
+          "velocity_unit_m_s": 0.1
+        },
+        "ordinary_physics": {
+          "eligible": true,
+          "expected_windows": 35,
+          "saved_windows": 35,
+          "missing_windows": 0,
+          "incomplete_or_invalid_windows": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "inverted_states": 0,
+          "inverted_windows": 0,
+          "minimum_volume_ratio": 0.6052462356038792,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        },
+        "intervention_physics": {
+          "eligible": true,
+          "expected_windows": 18,
+          "incomplete_or_invalid_windows": 0,
+          "inverted_windows": 0,
+          "inverted_states": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "minimum_volume_ratio": 0.6492514288824074
+        },
+        "inverted_states": 0,
+        "inverted_windows": 0,
+        "minimum_volume_ratio": 0.6052462356038792,
+        "ordinary_failures": [],
+        "intervention_failures": [],
+        "forward_contracts": {
+          "nonfinite_outputs": 0,
+          "max_fixed_increment_m": 0.0,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        }
+      },
+      "CV": {
+        "eligible": true,
+        "scores": {
+          "joint_score": 0.15869051562237269,
+          "position_score": 0.31358557012753474,
+          "velocity_score": 0.003795461117210632,
+          "coverage_complete": true,
+          "expected_cells": 24,
+          "observed_cells": 24,
+          "missing_cells": [],
+          "duplicate_cells": [],
+          "invalid_cells": [],
+          "position_unit_m": 0.001,
+          "velocity_unit_m_s": 0.1
+        },
+        "ordinary_physics": {
+          "eligible": true,
+          "expected_windows": 35,
+          "saved_windows": 35,
+          "missing_windows": 0,
+          "incomplete_or_invalid_windows": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "inverted_states": 0,
+          "inverted_windows": 0,
+          "minimum_volume_ratio": 0.6051368783814774,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        },
+        "intervention_physics": {
+          "eligible": true,
+          "expected_windows": 18,
+          "incomplete_or_invalid_windows": 0,
+          "inverted_windows": 0,
+          "inverted_states": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "minimum_volume_ratio": 0.6424311793497953
+        },
+        "inverted_states": 0,
+        "inverted_windows": 0,
+        "minimum_volume_ratio": 0.6051368783814774,
+        "ordinary_failures": [],
+        "intervention_failures": [],
+        "forward_contracts": {
+          "nonfinite_outputs": 0,
+          "max_fixed_increment_m": 0.0,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        }
+      }
+    }
+  },
+  {
+    "stage": "exact_2000",
+    "status": "completed",
+    "per_method": {
+      "Base": {
+        "eligible": true,
+        "scores": {
+          "joint_score": 0.0972650011238014,
+          "position_score": 0.13698741473150133,
+          "velocity_score": 0.05754258751610146,
+          "coverage_complete": true,
+          "expected_cells": 24,
+          "observed_cells": 24,
+          "missing_cells": [],
+          "duplicate_cells": [],
+          "invalid_cells": [],
+          "position_unit_m": 0.001,
+          "velocity_unit_m_s": 0.1
+        },
+        "ordinary_physics": {
+          "eligible": true,
+          "expected_windows": 35,
+          "saved_windows": 35,
+          "missing_windows": 0,
+          "incomplete_or_invalid_windows": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "inverted_states": 0,
+          "inverted_windows": 0,
+          "minimum_volume_ratio": 0.49274195390313086,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        },
+        "intervention_physics": {
+          "eligible": true,
+          "expected_windows": 18,
+          "incomplete_or_invalid_windows": 0,
+          "inverted_windows": 0,
+          "inverted_states": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "minimum_volume_ratio": 0.5219485378967257
+        },
+        "inverted_states": 0,
+        "inverted_windows": 0,
+        "minimum_volume_ratio": 0.49274195390313086,
+        "ordinary_failures": [],
+        "intervention_failures": [],
+        "forward_contracts": {
+          "nonfinite_outputs": 0,
+          "max_fixed_increment_m": 0.0,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        }
+      },
+      "V": {
+        "eligible": true,
+        "scores": {
+          "joint_score": 0.10408963411068077,
+          "position_score": 0.14434556654733494,
+          "velocity_score": 0.0638337016740266,
+          "coverage_complete": true,
+          "expected_cells": 24,
+          "observed_cells": 24,
+          "missing_cells": [],
+          "duplicate_cells": [],
+          "invalid_cells": [],
+          "position_unit_m": 0.001,
+          "velocity_unit_m_s": 0.1
+        },
+        "ordinary_physics": {
+          "eligible": true,
+          "expected_windows": 35,
+          "saved_windows": 35,
+          "missing_windows": 0,
+          "incomplete_or_invalid_windows": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "inverted_states": 0,
+          "inverted_windows": 0,
+          "minimum_volume_ratio": 0.4759731555167623,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        },
+        "intervention_physics": {
+          "eligible": true,
+          "expected_windows": 18,
+          "incomplete_or_invalid_windows": 0,
+          "inverted_windows": 0,
+          "inverted_states": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "minimum_volume_ratio": 0.5115529354537827
+        },
+        "inverted_states": 0,
+        "inverted_windows": 0,
+        "minimum_volume_ratio": 0.4759731555167623,
+        "ordinary_failures": [],
+        "intervention_failures": [],
+        "forward_contracts": {
+          "nonfinite_outputs": 0,
+          "max_fixed_increment_m": 0.0,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        }
+      },
+      "R": {
+        "eligible": true,
+        "scores": {
+          "joint_score": 0.16646515356065078,
+          "position_score": 0.3132337831080602,
+          "velocity_score": 0.019696524013241352,
+          "coverage_complete": true,
+          "expected_cells": 24,
+          "observed_cells": 24,
+          "missing_cells": [],
+          "duplicate_cells": [],
+          "invalid_cells": [],
+          "position_unit_m": 0.001,
+          "velocity_unit_m_s": 0.1
+        },
+        "ordinary_physics": {
+          "eligible": true,
+          "expected_windows": 35,
+          "saved_windows": 35,
+          "missing_windows": 0,
+          "incomplete_or_invalid_windows": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "inverted_states": 0,
+          "inverted_windows": 0,
+          "minimum_volume_ratio": 0.6052462356038792,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        },
+        "intervention_physics": {
+          "eligible": true,
+          "expected_windows": 18,
+          "incomplete_or_invalid_windows": 0,
+          "inverted_windows": 0,
+          "inverted_states": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "minimum_volume_ratio": 0.6492514288824074
+        },
+        "inverted_states": 0,
+        "inverted_windows": 0,
+        "minimum_volume_ratio": 0.6052462356038792,
+        "ordinary_failures": [],
+        "intervention_failures": [],
+        "forward_contracts": {
+          "nonfinite_outputs": 0,
+          "max_fixed_increment_m": 0.0,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        }
+      },
+      "VR": {
+        "eligible": true,
+        "scores": {
+          "joint_score": 0.18274435045427556,
+          "position_score": 0.3408556357147665,
+          "velocity_score": 0.02463306519378462,
+          "coverage_complete": true,
+          "expected_cells": 24,
+          "observed_cells": 24,
+          "missing_cells": [],
+          "duplicate_cells": [],
+          "invalid_cells": [],
+          "position_unit_m": 0.001,
+          "velocity_unit_m_s": 0.1
+        },
+        "ordinary_physics": {
+          "eligible": true,
+          "expected_windows": 35,
+          "saved_windows": 35,
+          "missing_windows": 0,
+          "incomplete_or_invalid_windows": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "inverted_states": 0,
+          "inverted_windows": 0,
+          "minimum_volume_ratio": 0.6052462356038792,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        },
+        "intervention_physics": {
+          "eligible": true,
+          "expected_windows": 18,
+          "incomplete_or_invalid_windows": 0,
+          "inverted_windows": 0,
+          "inverted_states": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "minimum_volume_ratio": 0.6492514288824074
+        },
+        "inverted_states": 0,
+        "inverted_windows": 0,
+        "minimum_volume_ratio": 0.6052462356038792,
+        "ordinary_failures": [],
+        "intervention_failures": [],
+        "forward_contracts": {
+          "nonfinite_outputs": 0,
+          "max_fixed_increment_m": 0.0,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        }
+      },
+      "CV": {
+        "eligible": true,
+        "scores": {
+          "joint_score": 0.15869051562237269,
+          "position_score": 0.31358557012753474,
+          "velocity_score": 0.003795461117210632,
+          "coverage_complete": true,
+          "expected_cells": 24,
+          "observed_cells": 24,
+          "missing_cells": [],
+          "duplicate_cells": [],
+          "invalid_cells": [],
+          "position_unit_m": 0.001,
+          "velocity_unit_m_s": 0.1
+        },
+        "ordinary_physics": {
+          "eligible": true,
+          "expected_windows": 35,
+          "saved_windows": 35,
+          "missing_windows": 0,
+          "incomplete_or_invalid_windows": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "inverted_states": 0,
+          "inverted_windows": 0,
+          "minimum_volume_ratio": 0.6051368783814774,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        },
+        "intervention_physics": {
+          "eligible": true,
+          "expected_windows": 18,
+          "incomplete_or_invalid_windows": 0,
+          "inverted_windows": 0,
+          "inverted_states": 0,
+          "nonfinite_states": 0,
+          "fixed_boundary_violating_states": 0,
+          "minimum_volume_ratio": 0.6424311793497953
+        },
+        "inverted_states": 0,
+        "inverted_windows": 0,
+        "minimum_volume_ratio": 0.6051368783814774,
+        "ordinary_failures": [],
+        "intervention_failures": [],
+        "forward_contracts": {
+          "nonfinite_outputs": 0,
+          "max_fixed_increment_m": 0.0,
+          "max_fixed_position_error_m": 0.0,
+          "max_fixed_velocity_m_s": 0.0
+        }
+      }
+    }
+  }
+]

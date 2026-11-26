@@ -1,0 +1,21 @@
+{
+  "trainings_completed": 2,
+  "updates_each": 2000,
+  "formal_training_and_evaluation_seconds": 367.7922170162201,
+  "postanalysis_delivery_elapsed_seconds": 798.6158101558685,
+  "within_wall_budget": true,
+  "formal_train_failures": [],
+  "calibration_rejection_before_training": true,
+  "additional_parameter_search": false,
+  "original_selected_and_exact_weights_reproduce_history_bitwise": true,
+  "frozen_source_data_inputs_and_historical_results_unchanged": true,
+  "independent_evaluation_checks": 6,
+  "independent_contact_checks": 12,
+  "pytest_passed": 259,
+  "ruff_passed": true,
+  "all_big_artifacts_ignored": true,
+  "big_files": 72,
+  "big_bytes": 63963744,
+  "independent_test_verified": false,
+  "requested_joint_evidence_gate_passed": false
+}

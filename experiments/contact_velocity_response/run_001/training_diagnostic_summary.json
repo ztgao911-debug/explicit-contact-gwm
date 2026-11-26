@@ -1,0 +1,54 @@
+[
+  {
+    "arm": "Base",
+    "updates": 2000,
+    "clipped_fraction": 1.0,
+    "preclip_gradient_min": 6.112521171569824,
+    "preclip_gradient_max": 649.8677978515625,
+    "minimum_training_volume_ratio": 0.1390279796313377,
+    "inverted_training_observations": 0,
+    "maximum_sampled_tanh_gt095_fraction": 0.0,
+    "maximum_sampled_tanh_gt099_fraction": 0.0,
+    "saturation_probe_scope": "all108 factual central initial states, each50updates",
+    "pair_and_total_loss_not_numerically_comparable_across_normalizations": true
+  },
+  {
+    "arm": "V",
+    "updates": 2000,
+    "clipped_fraction": 1.0,
+    "preclip_gradient_min": 6.071305274963379,
+    "preclip_gradient_max": 649.8685302734375,
+    "minimum_training_volume_ratio": 0.13902796717766044,
+    "inverted_training_observations": 0,
+    "maximum_sampled_tanh_gt095_fraction": 0.0,
+    "maximum_sampled_tanh_gt099_fraction": 0.0,
+    "saturation_probe_scope": "all108 factual central initial states, each50updates",
+    "pair_and_total_loss_not_numerically_comparable_across_normalizations": true
+  },
+  {
+    "arm": "R",
+    "updates": 2000,
+    "clipped_fraction": 1.0,
+    "preclip_gradient_min": 24.57464599609375,
+    "preclip_gradient_max": 1618.616943359375,
+    "minimum_training_volume_ratio": 0.13910796580290213,
+    "inverted_training_observations": 0,
+    "maximum_sampled_tanh_gt095_fraction": 0.0,
+    "maximum_sampled_tanh_gt099_fraction": 0.0,
+    "saturation_probe_scope": "all108 factual central initial states, each50updates",
+    "pair_and_total_loss_not_numerically_comparable_across_normalizations": true
+  },
+  {
+    "arm": "VR",
+    "updates": 2000,
+    "clipped_fraction": 1.0,
+    "preclip_gradient_min": 24.14778709411621,
+    "preclip_gradient_max": 1616.3448486328125,
+    "minimum_training_volume_ratio": 0.13910846791676648,
+    "inverted_training_observations": 0,
+    "maximum_sampled_tanh_gt095_fraction": 0.0,
+    "maximum_sampled_tanh_gt099_fraction": 0.0,
+    "saturation_probe_scope": "all108 factual central initial states, each50updates",
+    "pair_and_total_loss_not_numerically_comparable_across_normalizations": true
+  }
+]

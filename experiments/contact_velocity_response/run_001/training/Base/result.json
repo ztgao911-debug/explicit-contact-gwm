@@ -1,0 +1,26 @@
+{
+  "arm": "Base",
+  "seed": 7,
+  "attempt": 1,
+  "status": "trained",
+  "started_epoch": 1795673147.146442,
+  "artifact_directory": "outputs/contact_velocity_response/run_001/train/Base/attempt_01",
+  "training": {
+    "arm": "Base",
+    "updates_completed": 2000,
+    "selected_step": 500,
+    "selection_score": 0.16675600411539285,
+    "elapsed_seconds": 311.77112666598987,
+    "clipped_updates": 2000,
+    "clipped_fraction": 1.0,
+    "finite_gradients": true,
+    "consistency_loss_used": false,
+    "pair_normalized": false,
+    "conditioner_calls": 102150
+  },
+  "twenty_step_reload_bitwise_equal": true,
+  "actual_native_queries": 0,
+  "torch_threads": 1,
+  "elapsed_seconds": 314.01595379196806,
+  "completed_epoch": 1795673461.157006
+}

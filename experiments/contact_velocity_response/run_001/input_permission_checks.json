@@ -1,0 +1,8 @@
+{
+  "native_queries_evaluation": 0,
+  "native_queries_training": 0,
+  "right_arrays_loaded": false,
+  "velocity_feature_gradient": "attached current node v; geometry/normals/barycentrics detached",
+  "future_labels_only_supervision": true,
+  "independent_test_verified": false
+}

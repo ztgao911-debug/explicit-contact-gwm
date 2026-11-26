@@ -1,0 +1,70 @@
+{
+  "seed": 7,
+  "updates_each": 2000,
+  "arms": [
+    "original",
+    "consistent"
+  ],
+  "condition": "G",
+  "parameters_each": 45324,
+  "training": {
+    "updates": 2000,
+    "batch_size": 16,
+    "validation_interval": 50,
+    "minimum_learning_rate_fraction": 0.01,
+    "gradient_clip": 1.0,
+    "loss_multiplier": 100.0,
+    "position_loss_unit_m": 0.001,
+    "velocity_loss_unit_m_s": 0.1,
+    "neighborhood_weight": 0.5,
+    "branch_absolute_weight": 1.0,
+    "paired_response_weight": 1.0,
+    "milestone_updates": [
+      0,
+      200,
+      500,
+      1000,
+      2000
+    ]
+  },
+  "comparison": {
+    "variants": [
+      "RAW",
+      "G",
+      "G0"
+    ],
+    "parent_protocol": "experiments/short_multistep/run_001/protocol.json",
+    "horizon": 3,
+    "learning_rate": 0.0001,
+    "velocity_weight": 0.5,
+    "mesh_weight": 0.001,
+    "seed": 7,
+    "no_search_or_replication": true,
+    "raw_gate": "constant_one_without_contact_information",
+    "raw_context_dimension": 36,
+    "evaluation_methods": [
+      "RAW",
+      "G",
+      "G0",
+      "CV"
+    ]
+  },
+  "consistency": {
+    "approximation": "endpoint_trapezoid_with_native_label_defect",
+    "weight": 1.0,
+    "dt_s": 0.01,
+    "loss_unit_m": 0.001,
+    "neighborhood_weight": 0.5,
+    "supervised_terms": [
+      "ordinary_current_state",
+      "each_autoregressive_interval"
+    ],
+    "pair_response_loss": "unchanged",
+    "truth_defect": "native_dx_minus_dt_half_times_current_plus_next_instantaneous_velocity",
+    "truth_defect_is_label_only": true,
+    "inference_update": "unchanged_original_joint_state_map",
+    "claim_scope": "calibrated_cross_supervision_not_hard_kinematics_or_identified_continuous_force_law",
+    "no_hyperparameter_search": true
+  },
+  "maximum_trainings": 2
+}

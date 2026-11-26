@@ -1,0 +1,13 @@
+## research/unified-dynamics
+ M README.md
+?? configs/position_velocity_consistency.yaml
+?? configs/position_velocity_consistency_corrected.yaml
+?? experiments/contact_velocity_response/
+?? experiments/position_velocity_consistency/
+?? scripts/calibrate_state_consistency.py
+?? scripts/report_state_consistency.py
+?? scripts/run_state_consistency.py
+?? scripts/state_consistency_training.py
+?? src/contact_gwm/integral_consistency.py
+?? src/contact_gwm/state_consistency.py
+?? tests/test_state_consistency.py

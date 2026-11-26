@@ -1,0 +1,27 @@
+{
+  "active_config": "configs/position_velocity_consistency_corrected.yaml",
+  "only_active_arms": [
+    "original",
+    "consistent"
+  ],
+  "active_seed": 7,
+  "active_maximum_trainings": 2,
+  "shared_AB_fields_not_executed": [
+    "experiments.seeds",
+    "experiments.maximum_trainings",
+    "experiments.evaluation_stages",
+    "comparison.variants",
+    "comparison.evaluation_methods"
+  ],
+  "base_settings_used": [
+    "model",
+    "training",
+    "normalization through foundation",
+    "validation",
+    "evaluation",
+    "comparison.horizon",
+    "comparison.learning_rate",
+    "comparison.velocity_weight",
+    "comparison.mesh_weight"
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "primary_stage": "selected",
+  "all_rules_frozen_before_training": true,
+  "arms": [
+    {
+      "method": "V",
+      "available": true,
+      "contact_four_errors_all_lower": false,
+      "faster_down_all12_cosines_positive": false,
+      "faster_down_positive": 2,
+      "faster_down_negative": 10,
+      "faster_down_undefined": 0,
+      "faster_down_minimum_cosine": -0.5238574458044108,
+      "multistep_both_no_worse": true,
+      "physical_both_pass": true,
+      "joint_pass": false,
+      "contact_changes": {
+        "contact_position_active_um": {
+          "Base": 103.6967927920558,
+          "candidate": 108.47331230720765,
+          "reduction_percent": -4.606236496369043
+        },
+        "contact_position_ROI_um": {
+          "Base": 159.91920625838296,
+          "candidate": 173.29833355624913,
+          "reduction_percent": -8.366179154397123
+        },
+        "contact_velocity_active_mm_s": {
+          "Base": 11.260568044166538,
+          "candidate": 11.948204156693105,
+          "reduction_percent": -6.1065845864036294
+        },
+        "contact_velocity_ROI_mm_s": {
+          "Base": 18.05172756963113,
+          "candidate": 19.281895435683847,
+          "reduction_percent": -6.814682203171851
+        }
+      }
+    },
+    {
+      "method": "R",
+      "available": true,
+      "contact_four_errors_all_lower": false,
+      "faster_down_all12_cosines_positive": false,
+      "faster_down_positive": 8,
+      "faster_down_negative": 4,
+      "faster_down_undefined": 0,
+      "faster_down_minimum_cosine": -0.7689289199621853,
+      "multistep_both_no_worse": false,
+      "physical_both_pass": true,
+      "joint_pass": false,
+      "contact_changes": {
+        "contact_position_active_um": {
+          "Base": 103.6967927920558,
+          "candidate": 124.58671986160866,
+          "reduction_percent": -20.145200740628134
+        },
+        "contact_position_ROI_um": {
+          "Base": 159.91920625838296,
+          "candidate": 160.6007818726252,
+          "reduction_percent": -0.4261999732171118
+        },
+        "contact_velocity_active_mm_s": {
+          "Base": 11.260568044166538,
+          "candidate": 18.201957087872856,
+          "reduction_percent": -61.64332932833045
+        },
+        "contact_velocity_ROI_mm_s": {
+          "Base": 18.05172756963113,
+          "candidate": 25.144644696991293,
+          "reduction_percent": -39.29217910031366
+        }
+      }
+    },
+    {
+      "method": "VR",
+      "available": true,
+      "contact_four_errors_all_lower": false,
+      "faster_down_all12_cosines_positive": false,
+      "faster_down_positive": 4,
+      "faster_down_negative": 8,
+      "faster_down_undefined": 0,
+      "faster_down_minimum_cosine": -0.7225339375828984,
+      "multistep_both_no_worse": false,
+      "physical_both_pass": true,
+      "joint_pass": false,
+      "contact_changes": {
+        "contact_position_active_um": {
+          "Base": 103.6967927920558,
+          "candidate": 127.19343475381571,
+          "reduction_percent": -22.65898619340905
+        },
+        "contact_position_ROI_um": {
+          "Base": 159.91920625838296,
+          "candidate": 171.56234673085723,
+          "reduction_percent": -7.280639233327824
+        },
+        "contact_velocity_active_mm_s": {
+          "Base": 11.260568044166538,
+          "candidate": 18.608933254925706,
+          "reduction_percent": -65.2575001717248
+        },
+        "contact_velocity_ROI_mm_s": {
+          "Base": 18.05172756963113,
+          "candidate": 26.74075176626418,
+          "reduction_percent": -48.13403128934215
+        }
+      }
+    }
+  ],
+  "independent_test_verified": false
+}

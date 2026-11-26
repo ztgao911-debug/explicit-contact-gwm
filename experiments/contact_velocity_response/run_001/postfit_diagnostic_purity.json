@@ -1,0 +1,50 @@
+[
+  {
+    "stage": "selected",
+    "arm": "Base",
+    "parameters_and_RNG_unchanged": true,
+    "optimizer_steps": 0
+  },
+  {
+    "stage": "selected",
+    "arm": "V",
+    "parameters_and_RNG_unchanged": true,
+    "optimizer_steps": 0
+  },
+  {
+    "stage": "selected",
+    "arm": "R",
+    "parameters_and_RNG_unchanged": true,
+    "optimizer_steps": 0
+  },
+  {
+    "stage": "selected",
+    "arm": "VR",
+    "parameters_and_RNG_unchanged": true,
+    "optimizer_steps": 0
+  },
+  {
+    "stage": "exact_2000",
+    "arm": "Base",
+    "parameters_and_RNG_unchanged": true,
+    "optimizer_steps": 0
+  },
+  {
+    "stage": "exact_2000",
+    "arm": "V",
+    "parameters_and_RNG_unchanged": true,
+    "optimizer_steps": 0
+  },
+  {
+    "stage": "exact_2000",
+    "arm": "R",
+    "parameters_and_RNG_unchanged": true,
+    "optimizer_steps": 0
+  },
+  {
+    "stage": "exact_2000",
+    "arm": "VR",
+    "parameters_and_RNG_unchanged": true,
+    "optimizer_steps": 0
+  }
+]

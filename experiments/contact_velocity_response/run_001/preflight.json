@@ -1,0 +1,8 @@
+{
+  "terminal_to_first_position_gradient_norm": 2.3550288644331308,
+  "terminal_to_first_velocity_gradient_norm": 0.05934432475986275,
+  "new_features_to_current_velocity_gradient_norm": 4275.149352966981,
+  "central_current_contact_case": 6,
+  "train_inference_bitwise_equal": true,
+  "no_optimizer_steps": true
+}

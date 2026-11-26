@@ -1,0 +1,65 @@
+{
+  "rows": [
+    {
+      "type": "detach",
+      "pairs": 18,
+      "active_nodes": 105,
+      "raw_position_vector_rms_m": 0.0008254177585825001,
+      "raw_velocity_vector_rms_m_s": 0.10401871359106353,
+      "position_unit_m": 0.0008254177585825001,
+      "velocity_unit_m_s": 0.10401871359106353,
+      "position_floor_active": false,
+      "velocity_floor_active": false
+    },
+    {
+      "type": "shift_left",
+      "pairs": 18,
+      "active_nodes": 105,
+      "raw_position_vector_rms_m": 0.00040898837827843206,
+      "raw_velocity_vector_rms_m_s": 0.0421553219803381,
+      "position_unit_m": 0.00040898837827843206,
+      "velocity_unit_m_s": 0.0421553219803381,
+      "position_floor_active": false,
+      "velocity_floor_active": false
+    },
+    {
+      "type": "shift_right",
+      "pairs": 18,
+      "active_nodes": 105,
+      "raw_position_vector_rms_m": 0.00037761854105830317,
+      "raw_velocity_vector_rms_m_s": 0.03864351583421446,
+      "position_unit_m": 0.00037761854105830317,
+      "velocity_unit_m_s": 0.03864351583421446,
+      "position_floor_active": false,
+      "velocity_floor_active": false
+    },
+    {
+      "type": "deeper",
+      "pairs": 18,
+      "active_nodes": 105,
+      "raw_position_vector_rms_m": 5.0815861545968126e-05,
+      "raw_velocity_vector_rms_m_s": 0.008021341731363877,
+      "position_unit_m": 5.0815861545968126e-05,
+      "velocity_unit_m_s": 0.008021341731363877,
+      "position_floor_active": false,
+      "velocity_floor_active": false
+    },
+    {
+      "type": "faster_down",
+      "pairs": 18,
+      "active_nodes": 105,
+      "raw_position_vector_rms_m": 7.323693958504571e-06,
+      "raw_velocity_vector_rms_m_s": 0.000897908986755563,
+      "position_unit_m": 7.323693958504571e-06,
+      "velocity_unit_m_s": 0.000897908986755563,
+      "position_floor_active": false,
+      "velocity_floor_active": false
+    }
+  ],
+  "source": "all90 independent central initial pairs",
+  "position_floor_m": 1e-06,
+  "velocity_floor_m_s": 0.0001,
+  "floors_are_numeric_settings_not_noise_measurements": true,
+  "left_labels_used": false,
+  "right_arrays_loaded": false
+}

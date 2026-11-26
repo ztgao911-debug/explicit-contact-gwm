@@ -1,0 +1,145 @@
+{
+  "all_initial_weights": [
+    {
+      "arm": "Base",
+      "common_initial_bitwise_equal": true
+    },
+    {
+      "arm": "V",
+      "common_initial_bitwise_equal": true
+    },
+    {
+      "arm": "R",
+      "common_initial_bitwise_equal": true
+    },
+    {
+      "arm": "VR",
+      "common_initial_bitwise_equal": true
+    }
+  ],
+  "central_only_scales_independent_NumPy": [
+    {
+      "type": "detach",
+      "pairs": 18,
+      "matches": true
+    },
+    {
+      "type": "shift_left",
+      "pairs": 18,
+      "matches": true
+    },
+    {
+      "type": "shift_right",
+      "pairs": 18,
+      "matches": true
+    },
+    {
+      "type": "deeper",
+      "pairs": 18,
+      "matches": true
+    },
+    {
+      "type": "faster_down",
+      "pairs": 18,
+      "matches": true
+    }
+  ],
+  "heterogeneous_pair_units_independent_formula": [
+    {
+      "arm": "Base",
+      "production": 0.6115038394927979,
+      "independent": 0.6115038193614015,
+      "matches": true
+    },
+    {
+      "arm": "V",
+      "production": 0.5826367139816284,
+      "independent": 0.5826367209417278,
+      "matches": true
+    },
+    {
+      "arm": "R",
+      "production": 0.39114975929260254,
+      "independent": 0.3911497483454901,
+      "matches": true
+    },
+    {
+      "arm": "VR",
+      "production": 0.38988643884658813,
+      "independent": 0.3898864342740515,
+      "matches": true
+    }
+  ],
+  "future_label_poisoning": [
+    {
+      "arm": "Base",
+      "future_positions_and_velocities_poisoned_only_after_initialization": true,
+      "all_three_predictions_bitwise_unchanged": true,
+      "supervised_loss_nonfinite_as_expected": true,
+      "parameters_RNG_and_input_cache_unchanged": true,
+      "optimizer_steps": 0
+    },
+    {
+      "arm": "V",
+      "future_positions_and_velocities_poisoned_only_after_initialization": true,
+      "all_three_predictions_bitwise_unchanged": true,
+      "supervised_loss_nonfinite_as_expected": true,
+      "parameters_RNG_and_input_cache_unchanged": true,
+      "optimizer_steps": 0
+    },
+    {
+      "arm": "R",
+      "future_positions_and_velocities_poisoned_only_after_initialization": true,
+      "all_three_predictions_bitwise_unchanged": true,
+      "supervised_loss_nonfinite_as_expected": true,
+      "parameters_RNG_and_input_cache_unchanged": true,
+      "optimizer_steps": 0
+    },
+    {
+      "arm": "VR",
+      "future_positions_and_velocities_poisoned_only_after_initialization": true,
+      "all_three_predictions_bitwise_unchanged": true,
+      "supervised_loss_nonfinite_as_expected": true,
+      "parameters_RNG_and_input_cache_unchanged": true,
+      "optimizer_steps": 0
+    }
+  ],
+  "unused_input_columns": [
+    {
+      "arm": "Base",
+      "checkpoint": "selected_weights.pt",
+      "inactive_columns_remain_zero": true
+    },
+    {
+      "arm": "Base",
+      "checkpoint": "exact_2000.pt",
+      "inactive_columns_remain_zero": true
+    },
+    {
+      "arm": "R",
+      "checkpoint": "selected_weights.pt",
+      "inactive_columns_remain_zero": true
+    },
+    {
+      "arm": "R",
+      "checkpoint": "exact_2000.pt",
+      "inactive_columns_remain_zero": true
+    }
+  ],
+  "Base_vs_historical_G": [
+    {
+      "new": "selected_weights.pt",
+      "historical": "prefix_2000.pt",
+      "folded_parameters_bitwise_equal": true
+    },
+    {
+      "new": "exact_2000.pt",
+      "historical": "exact_2000.pt",
+      "folded_parameters_bitwise_equal": true
+    }
+  ],
+  "frozen_source_data_caches_unchanged": true,
+  "native_queries": 0,
+  "right_arrays_loaded": false,
+  "elapsed_at_check_end": 2495.518255710602
+}

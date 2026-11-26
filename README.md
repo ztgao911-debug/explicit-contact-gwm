@@ -13,6 +13,11 @@
 固定恢复片段的实验用于排障；当前主线与下一阶段验收见
 [研究目标与验证协议](docs/research-objectives-and-validation.md)。
 
+当前各版本公式及假设见[公式审查清单](docs/formula-audit.md)。
+最新的[位置—速度一致性对照](experiments/position_velocity_consistency/run_002/REPORT.md)
+保留原网络和更新，只增加真值积分缺陷校准后的耦合监督；接触位置有改善，
+但ROI速度和加快下压响应方向未同时改善，尚未通过本轮联合证据门槛。
+
 ## 研究动机
 
 现有视觉世界模型通常直接学习从当前状态和机器人动作到未来状态的映射：

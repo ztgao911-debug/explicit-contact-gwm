@@ -1,0 +1,26 @@
+{
+  "arm": "VR",
+  "seed": 7,
+  "attempt": 1,
+  "status": "trained",
+  "started_epoch": 1795673472.223994,
+  "artifact_directory": "outputs/contact_velocity_response/run_001/train/VR/attempt_01",
+  "training": {
+    "arm": "VR",
+    "updates_completed": 2000,
+    "selected_step": 1850,
+    "selection_score": 0.18346173908925628,
+    "elapsed_seconds": 325.9548048329889,
+    "clipped_updates": 2000,
+    "clipped_fraction": 1.0,
+    "finite_gradients": true,
+    "consistency_loss_used": false,
+    "pair_normalized": true,
+    "conditioner_calls": 102150
+  },
+  "twenty_step_reload_bitwise_equal": true,
+  "actual_native_queries": 0,
+  "torch_threads": 1,
+  "elapsed_seconds": 328.0824644580134,
+  "completed_epoch": 1795673800.327994
+}

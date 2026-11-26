@@ -1,0 +1,8 @@
+{
+  "training_native_queries": 0,
+  "evaluation_native_queries": 0,
+  "same_G_current_input_permissions": true,
+  "future_native_defects_only_supervision": true,
+  "right_arrays_loaded": false,
+  "independent_test_verified": false
+}

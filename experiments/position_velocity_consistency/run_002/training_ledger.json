@@ -1,0 +1,67 @@
+[
+  {
+    "arm": "original",
+    "seed": 7,
+    "status": "trained",
+    "artifact_directory": "outputs/position_velocity_consistency/run_002/train/original/attempt_01",
+    "started_epoch": 1794302597.856412,
+    "training": {
+      "candidate": {
+        "id": "original",
+        "mode": "autoregressive",
+        "horizon": 3,
+        "learning_rate": 0.0001,
+        "velocity_weight": 0.5,
+        "mesh_weight": 0.001
+      },
+      "seed": 7,
+      "updates_completed": 2000,
+      "selected_step": 500,
+      "selection_score": 0.16675600411539285,
+      "training_elapsed_seconds": 298.3066059999983,
+      "native_queries_training_and_selection": 102150,
+      "clipped_updates": 2000,
+      "finite_gradients": true,
+      "conditional_gradient": "native current contacts stop-gradient; x/v/features/kernel attached"
+    },
+    "reload": {
+      "twenty_step_position_velocity_bitwise_equal": true
+    },
+    "actual_native_queries": 0,
+    "elapsed_seconds": 300.18712862499524,
+    "completed_epoch": 1794302898.042392
+  },
+  {
+    "arm": "consistent",
+    "seed": 7,
+    "status": "trained",
+    "artifact_directory": "outputs/position_velocity_consistency/run_002/train/consistent/attempt_01",
+    "started_epoch": 1794302597.862564,
+    "training": {
+      "candidate": {
+        "id": "consistent",
+        "mode": "autoregressive",
+        "horizon": 3,
+        "learning_rate": 0.0001,
+        "velocity_weight": 0.5,
+        "mesh_weight": 0.001
+      },
+      "seed": 7,
+      "updates_completed": 2000,
+      "selected_step": 500,
+      "selection_score": 0.16611905089741535,
+      "training_elapsed_seconds": 320.4886594999989,
+      "native_queries_training_and_selection": 102150,
+      "clipped_updates": 2000,
+      "finite_gradients": true,
+      "additional_objective": "unit-weight ordinary plus mean AR integral-defect matching",
+      "inference_update_unchanged": true
+    },
+    "reload": {
+      "twenty_step_position_velocity_bitwise_equal": true
+    },
+    "actual_native_queries": 0,
+    "elapsed_seconds": 322.3460172089981,
+    "completed_epoch": 1794302920.2071512
+  }
+]

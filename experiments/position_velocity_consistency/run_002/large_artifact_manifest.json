@@ -1,0 +1,293 @@
+{
+  "ignored_large_artifacts": {
+    "outputs/position_velocity_consistency/run_002/shared_schedule.npz": {
+      "sha256": "cc45c3dc21c260f81ef7d2d8d25efeedd187982d7462acf464a1504069cf09a1",
+      "bytes": 264773
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/ordinary/rollout_predictions.npz": {
+      "sha256": "8397cdf592d0d8bfcf398cbfe26eeae5efe1f9422d59432ca40bfa5eabc839af",
+      "bytes": 6257362
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/ordinary/one_step_predictions.npz": {
+      "sha256": "47a3bc44109176e4fd99b8a059f4b176016768743b4ed1f1b6f7811ff66f0a29",
+      "bytes": 19103942
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/70_base_predictions.npz": {
+      "sha256": "c4a6f5179db19729d4b5c531368f4e953c410ba0729c02949c2decb2ad99f86e",
+      "bytes": 219775
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/110_shift_right_predictions.npz": {
+      "sha256": "bf2fcb366c392a9acacd908580c46bf5c857e08b18819a9f7374cb9cdca5fbf1",
+      "bytes": 216708
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/110_faster_down_predictions.npz": {
+      "sha256": "ce0332eaae31c24e536111b6bd30b264536cc4288d0371505d61491bc81e15f4",
+      "bytes": 219060
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/150_masks.npz": {
+      "sha256": "2ac34b78f6c1659f6a2ad02d0185218402c334d95ed071691b54a3ac31b4e4f4",
+      "bytes": 866
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/70_shift_left_predictions.npz": {
+      "sha256": "a95532748298ad5bb8e797d70e53c7c2774d619073c638789e786031de79f1fb",
+      "bytes": 221970
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/70_shift_right_predictions.npz": {
+      "sha256": "1d7072ee678fb386c1a0ae06cbe6d2e30ace2f6a32515bf9c6b08fad10dec06d",
+      "bytes": 229147
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/70_faster_down_predictions.npz": {
+      "sha256": "71d7dd023f9769977ed838863fea5486d122ce4092fb91ff361f48cf109cd5f8",
+      "bytes": 219823
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/150_detach_predictions.npz": {
+      "sha256": "cbb8afdc226695af9497b29f2b9167ae1144b1da935b95b0ce5563e7ec5386dd",
+      "bytes": 228294
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/150_base_predictions.npz": {
+      "sha256": "d69d0006ddb95249361365a018ccd3dc83674960e00958dbdf1a3a26de3a068f",
+      "bytes": 228928
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/150_shift_right_predictions.npz": {
+      "sha256": "30410a7acef437af3c6e6fa79b6c03c464f0ffd225d33037f675f27806d199f5",
+      "bytes": 227627
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/150_faster_down_predictions.npz": {
+      "sha256": "7d9c9845b53645c65a7aca195fc2e77fa82a9db2b0d5c11f3573fb27233b4f9a",
+      "bytes": 228959
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/70_deeper_predictions.npz": {
+      "sha256": "35e8c9b86a932838394d0b7009979f56f27b3ccddcccf9649f67e93fbf1540d5",
+      "bytes": 225644
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/150_shift_left_predictions.npz": {
+      "sha256": "35c69be9eee3e26779a0780526e36d8e7414c71fc656ea087a1cc96868f9d1c9",
+      "bytes": 228007
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/110_detach_predictions.npz": {
+      "sha256": "275afe4a14f82f4af10947721863c701c08918e6be278cb93c249c9a321d3692",
+      "bytes": 230195
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/150_deeper_predictions.npz": {
+      "sha256": "ba4afb87c5298c220b8b638268ac62aa7f1699397de96645c45093f99fd00b7a",
+      "bytes": 222943
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/70_detach_predictions.npz": {
+      "sha256": "1ff1cfb813c4526e74da404bcc50263769d40f12317140f86aa4d6e3e134b096",
+      "bytes": 228530
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/110_base_predictions.npz": {
+      "sha256": "b476abb5d3f7556bee48650c3a1db35f2306569b064a1df0e0291b9508a403a4",
+      "bytes": 219195
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/110_masks.npz": {
+      "sha256": "f1e7f7b95d2d0e05cc264e34bbac1cc3f45131db4eeddce10106595bbc3d8acc",
+      "bytes": 866
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/70_masks.npz": {
+      "sha256": "23513a15e17cf851a200f194dacff0f06e2b663b940a889396e7fa8b0ae3a894",
+      "bytes": 865
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/110_shift_left_predictions.npz": {
+      "sha256": "a0232e48175bca88ca6dfa0934f74798278d12c970f6b1962d36d0f16731ffb9",
+      "bytes": 229385
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/exact_2000/response_evaluation/110_deeper_predictions.npz": {
+      "sha256": "f2a6c6bf41c0d019702399c207ffb53a1b08e61db44c135b322092460aacde88",
+      "bytes": 216018
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/ordinary/rollout_predictions.npz": {
+      "sha256": "2adc0364e229e63b723ed6e7a4b4f970110e14fb3623c7ded4a95314db90b053",
+      "bytes": 6165747
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/ordinary/one_step_predictions.npz": {
+      "sha256": "c8f76a0038de9988d6b231b99a66e69f04be52f76b9d8fe779509a98e17760f0",
+      "bytes": 19099357
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/70_base_predictions.npz": {
+      "sha256": "fe420318fb7eca43cdc3a3f8cec0f8699ac837113e5c40c12022e667c0451f48",
+      "bytes": 221876
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/110_shift_right_predictions.npz": {
+      "sha256": "d5c936ee2b67036b8f40c09decc20e361a8540aaefe97003efaa36fa72fca1a4",
+      "bytes": 213954
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/110_faster_down_predictions.npz": {
+      "sha256": "38238935d9d8c806bef715124af8eb6bc225060867a3a691dbcd830e3c17247b",
+      "bytes": 213934
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/150_masks.npz": {
+      "sha256": "2ac34b78f6c1659f6a2ad02d0185218402c334d95ed071691b54a3ac31b4e4f4",
+      "bytes": 866
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/70_shift_left_predictions.npz": {
+      "sha256": "ed4e571cf4a5217a83a2bdbd213e40422bdf541c6e55243ec5ccc615edeb65e3",
+      "bytes": 218526
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/70_shift_right_predictions.npz": {
+      "sha256": "01cc60662a4cef87e079b623b50c223e7ef3b7ba668b4d1d05d1004b332088cb",
+      "bytes": 225146
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/70_faster_down_predictions.npz": {
+      "sha256": "ece63d85897125590dc507dd763634dc850776809285d7b5d2681b0366270b17",
+      "bytes": 221948
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/150_detach_predictions.npz": {
+      "sha256": "c10b6f7416ecfe912af63437cd83e15baf0f45b3ae46585630b7b2149366f03b",
+      "bytes": 224868
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/150_base_predictions.npz": {
+      "sha256": "0e9adc4e4d2974cd743886f52942849d15a11924dbd59033cff2b0aa956ab90e",
+      "bytes": 215770
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/150_shift_right_predictions.npz": {
+      "sha256": "9ca3bef823ccfbd6693f54383f146682c636b6f06d217314d30d4b589c47ef37",
+      "bytes": 216335
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/150_faster_down_predictions.npz": {
+      "sha256": "8d9143986daa662f9bebd29670c1456a8e91c7137efc1776695ef3752fdc336b",
+      "bytes": 215750
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/70_deeper_predictions.npz": {
+      "sha256": "c2aeb6c21d6655634e996fa0980f76daa3be138740c1029fbc72ee31a24b3734",
+      "bytes": 224164
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/150_shift_left_predictions.npz": {
+      "sha256": "9935569c0ededfe8186f3bc548c75716f1c6eab38f41f7bab737ba4ed155f092",
+      "bytes": 223561
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/110_detach_predictions.npz": {
+      "sha256": "484b75c8b165925f26df1cb787ef84a7745b136213b5dad80d2cef53f82c41ff",
+      "bytes": 224000
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/150_deeper_predictions.npz": {
+      "sha256": "18e67b13fa612a97c9fbd9baa2b50df5a4159baca01609fb03a5b26324905088",
+      "bytes": 218120
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/70_detach_predictions.npz": {
+      "sha256": "8762d4b6b333de25a0dbcc477644c5441c2c0d7dcd82aae9174fa8dfa2c4a308",
+      "bytes": 224774
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/110_base_predictions.npz": {
+      "sha256": "c950c9c6716341a7d9bd4899d0e8e774386dbc9db3cdc374fd5eb569d944b70f",
+      "bytes": 213972
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/110_masks.npz": {
+      "sha256": "f1e7f7b95d2d0e05cc264e34bbac1cc3f45131db4eeddce10106595bbc3d8acc",
+      "bytes": 866
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/70_masks.npz": {
+      "sha256": "23513a15e17cf851a200f194dacff0f06e2b663b940a889396e7fa8b0ae3a894",
+      "bytes": 865
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/110_shift_left_predictions.npz": {
+      "sha256": "c0f287988c25389a19f82d51021beecfad224cd9dbaf156d8bd3cdea6cc1e7cf",
+      "bytes": 220136
+    },
+    "outputs/position_velocity_consistency/run_002/evaluation/selected/response_evaluation/110_deeper_predictions.npz": {
+      "sha256": "e50e1cfaddf98043b00424d5c37345d1bf9759840f1d55b38687950ef121da00",
+      "bytes": 214258
+    },
+    "outputs/position_velocity_consistency/run_002/train/consistent/attempt_01/exact_1000.pt": {
+      "sha256": "c6118d73420eb1fa8cabe251bb9b95ad57c874b196dfebdb0e32e358de9756da",
+      "bytes": 202933
+    },
+    "outputs/position_velocity_consistency/run_002/train/consistent/attempt_01/prefix_0200.pt": {
+      "sha256": "597349f2374e4744dc52183f6af02daefa68367eb1e30ee76b3b6c6c925da13e",
+      "bytes": 203018
+    },
+    "outputs/position_velocity_consistency/run_002/train/consistent/attempt_01/exact_2000.pt": {
+      "sha256": "6b6ee80fa628bd142dd2e6794b0bbc7dc6aaf25479819b3b5fc2d3b0997ba6fb",
+      "bytes": 202933
+    },
+    "outputs/position_velocity_consistency/run_002/train/consistent/attempt_01/exact_0000.pt": {
+      "sha256": "854af55f081a3c5cd7189dc96ed217ed441382bde19568034b7f0f09994a3904",
+      "bytes": 202933
+    },
+    "outputs/position_velocity_consistency/run_002/train/consistent/attempt_01/prefix_0500.pt": {
+      "sha256": "939a9f3e15e454fedcdd8afe8993b6c1f516f11ea6cad3b1eba7a5d2ad5de467",
+      "bytes": 203018
+    },
+    "outputs/position_velocity_consistency/run_002/train/consistent/attempt_01/prefix_1000.pt": {
+      "sha256": "2b36e661d12b05ea4478e6ff633990317f568dc61f645407c10aa8e4f6982be8",
+      "bytes": 203018
+    },
+    "outputs/position_velocity_consistency/run_002/train/consistent/attempt_01/selected_weights.pt": {
+      "sha256": "4d014ed0c3d12ae55da24d771a4f733b541568a4076aece95d2728e966e2e304",
+      "bytes": 203123
+    },
+    "outputs/position_velocity_consistency/run_002/train/consistent/attempt_01/exact_0200.pt": {
+      "sha256": "45226564c4f80875b15cb460077aa57042aabb01e42488ba0dd0cd4fc03d39fb",
+      "bytes": 202933
+    },
+    "outputs/position_velocity_consistency/run_002/train/consistent/attempt_01/checkpoint.pt": {
+      "sha256": "a2d9600a94a80da52aa44c19e1b339a9d8ae29fcc9d6b185e3874244795e66b9",
+      "bytes": 203701
+    },
+    "outputs/position_velocity_consistency/run_002/train/consistent/attempt_01/prefix_2000.pt": {
+      "sha256": "c1d0c90646ac5e062d0e2b921bc806de8d94aaa8e1c762b4b4b678ab669038d6",
+      "bytes": 203018
+    },
+    "outputs/position_velocity_consistency/run_002/train/consistent/attempt_01/prefix_0000.pt": {
+      "sha256": "246db2ffce235c6930fdd8ba2f8534584e2dd20fa99b10898ee28ecf43bff532",
+      "bytes": 203018
+    },
+    "outputs/position_velocity_consistency/run_002/train/consistent/attempt_01/last_weights.pt": {
+      "sha256": "a88be7bd335f6fa4eacd4aecb3a735d49e205fb5a4367b33aafdfe61b171721e",
+      "bytes": 202975
+    },
+    "outputs/position_velocity_consistency/run_002/train/consistent/attempt_01/exact_0500.pt": {
+      "sha256": "98d488bef17f4825ea4ea9b6ce7850ddd5caeac12647fcaa828d667c3ba6043e",
+      "bytes": 202933
+    },
+    "outputs/position_velocity_consistency/run_002/train/original/attempt_01/exact_1000.pt": {
+      "sha256": "40a84850f058226bc2ee4855222f801a007aeca786ea01c369dabfa60ce19159",
+      "bytes": 202933
+    },
+    "outputs/position_velocity_consistency/run_002/train/original/attempt_01/prefix_0200.pt": {
+      "sha256": "8af242dc456747f571b347dac496f517bf886ba166c8adcd320b7f04b1953c42",
+      "bytes": 203018
+    },
+    "outputs/position_velocity_consistency/run_002/train/original/attempt_01/exact_2000.pt": {
+      "sha256": "9e3401c5dee6cc6fbfe2a0a415d7fd6cbb3a3a92bd57be5dc122c06f522ce744",
+      "bytes": 202933
+    },
+    "outputs/position_velocity_consistency/run_002/train/original/attempt_01/exact_0000.pt": {
+      "sha256": "854af55f081a3c5cd7189dc96ed217ed441382bde19568034b7f0f09994a3904",
+      "bytes": 202933
+    },
+    "outputs/position_velocity_consistency/run_002/train/original/attempt_01/prefix_0500.pt": {
+      "sha256": "5eb4c5a727dec84791f12108aa3b483dd5a794409996d99b38c8328029153a09",
+      "bytes": 203018
+    },
+    "outputs/position_velocity_consistency/run_002/train/original/attempt_01/prefix_1000.pt": {
+      "sha256": "908a8c894c74a93f2ca489b5ba7212207fbe492cebe58ed13a0082604a58a8f6",
+      "bytes": 203018
+    },
+    "outputs/position_velocity_consistency/run_002/train/original/attempt_01/selected_weights.pt": {
+      "sha256": "2d83e8325e9ffe27a5ff0eb813e2ae609a11aa2bffb3610cf87306dc2a233902",
+      "bytes": 203123
+    },
+    "outputs/position_velocity_consistency/run_002/train/original/attempt_01/exact_0200.pt": {
+      "sha256": "f3b5882a28529982f212717a196ec80bbd140a8c0008cb3f33eb3f99a5498a7f",
+      "bytes": 202933
+    },
+    "outputs/position_velocity_consistency/run_002/train/original/attempt_01/checkpoint.pt": {
+      "sha256": "f4933bbde06fc0aaece0b103a159075300ed9afbbd0843f0285710b0a917305d",
+      "bytes": 203637
+    },
+    "outputs/position_velocity_consistency/run_002/train/original/attempt_01/prefix_2000.pt": {
+      "sha256": "f600eee9dc67a13b19f981f0c2e297c4ad3e1b7d62a835ae8dbd49d30c111ea4",
+      "bytes": 203018
+    },
+    "outputs/position_velocity_consistency/run_002/train/original/attempt_01/prefix_0000.pt": {
+      "sha256": "246db2ffce235c6930fdd8ba2f8534584e2dd20fa99b10898ee28ecf43bff532",
+      "bytes": 203018
+    },
+    "outputs/position_velocity_consistency/run_002/train/original/attempt_01/exact_0500.pt": {
+      "sha256": "3fc4bef1a786884d276d89cc906911dd4e2820e809aa463ea0c1b98bc95ae710",
+      "bytes": 202933
+    }
+  },
+  "total_bytes": 63963744
+}

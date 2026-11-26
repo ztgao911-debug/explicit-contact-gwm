@@ -1,0 +1,93 @@
+{
+  "pytest": {
+    "command": ".venv/bin/python -m pytest -q",
+    "executed": true,
+    "exit_code": 0,
+    "passed": 268,
+    "failed": 0,
+    "evidence": "Completed process 28087: four progress lines, final [100%], exit_code 0; collection independently recorded in test_collection.txt",
+    "run_scope": "entire existing suite plus both new test files"
+  },
+  "pytest_collection": {
+    "command": ".venv/bin/python -m pytest --collect-only -q",
+    "exit_code": 0,
+    "tests_collected": 268,
+    "files": {
+      "tests/test_bounded_search_data.py": 7,
+      "tests/test_bounded_search_evaluation.py": 3,
+      "tests/test_bounded_search_runner.py": 7,
+      "tests/test_bounded_search_training.py": 10,
+      "tests/test_budget_evaluation.py": 6,
+      "tests/test_contact_force.py": 2,
+      "tests/test_contact_geometry.py": 3,
+      "tests/test_contact_integration.py": 12,
+      "tests/test_contact_mechanism_audit.py": 7,
+      "tests/test_contact_response_export.py": 2,
+      "tests/test_contact_sampling.py": 8,
+      "tests/test_contact_velocity_budget.py": 1,
+      "tests/test_contact_velocity_response.py": 8,
+      "tests/test_continuous_contact_surface.py": 11,
+      "tests/test_deformation.py": 1,
+      "tests/test_differentiable_rollout.py": 7,
+      "tests/test_elastic_area.py": 8,
+      "tests/test_fair_conditioning.py": 5,
+      "tests/test_fair_replication_statistics.py": 9,
+      "tests/test_force_input_ablation.py": 4,
+      "tests/test_gaussian_training.py": 14,
+      "tests/test_joint_state_dynamics.py": 13,
+      "tests/test_loss_scale_diagnostics.py": 3,
+      "tests/test_neighbor_dynamics.py": 14,
+      "tests/test_optimization_diagnostics.py": 2,
+      "tests/test_paired_contact_response.py": 5,
+      "tests/test_pinned_contact_pipeline.py": 13,
+      "tests/test_recovery_multistep.py": 8,
+      "tests/test_recovery_response.py": 8,
+      "tests/test_recovery_response_weight.py": 5,
+      "tests/test_recovery_stability.py": 8,
+      "tests/test_repaired_contact_pipeline.py": 7,
+      "tests/test_search_protocol.py": 11,
+      "tests/test_soft_pilot.py": 3,
+      "tests/test_spatial_ablation.py": 6,
+      "tests/test_state_consistency.py": 6,
+      "tests/test_surface_proxies.py": 11,
+      "tests/test_unified_dynamics.py": 7,
+      "tests/test_verify_bounded_search.py": 2,
+      "tests/test_world_model.py": 1
+    }
+  },
+  "ruff": {
+    "command": ".venv/bin/ruff check .",
+    "executed": true,
+    "exit_code": 0,
+    "stdout": "All checks passed!"
+  },
+  "git_diff_check": {
+    "executed": true,
+    "exit_code": 0
+  },
+  "additional_checks": {
+    "command": ".venv/bin/python scripts/check_contact_velocity_response.py",
+    "executed": true,
+    "exit_code": 0,
+    "optimizer_steps": 0
+  },
+  "training_gradient_preflight": {
+    "executed": true,
+    "passed": true,
+    "evidence": "preflight.json"
+  },
+  "native_queries_in_G_training_and_evaluation": 0,
+  "right_independent_test": {
+    "executed": false,
+    "reason": "excluded by fixed protocol"
+  },
+  "seeds17_27": {
+    "executed": false,
+    "reason": "not authorized in this four-arm round"
+  },
+  "unified_graph_or_new_contact_law": {
+    "executed": false,
+    "reason": "excluded by requested scope"
+  },
+  "recorded_epoch": 1795674673.659478
+}

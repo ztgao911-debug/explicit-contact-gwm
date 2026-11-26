@@ -1,0 +1,13 @@
+{
+  "arm": "VR",
+  "updates_completed": 2000,
+  "selected_step": 1850,
+  "selection_score": 0.18346173908925628,
+  "elapsed_seconds": 325.9548048329889,
+  "clipped_updates": 2000,
+  "clipped_fraction": 1.0,
+  "finite_gradients": true,
+  "consistency_loss_used": false,
+  "pair_normalized": true,
+  "conditioner_calls": 102150
+}

@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "trainings_started": 4,
+  "trainings_completed": 4,
+  "failures": [],
+  "technical_retries": 0,
+  "algorithm_retries": 0,
+  "wall_elapsed_seconds": 1849.1140868663788,
+  "initial_read_allowance_included_seconds": 180,
+  "independent_test_verified": false
+}

@@ -1,0 +1,66 @@
+base_config: configs/ab_training_force.yaml
+report_directory: experiments/contact_velocity_response/run_001
+output_directory: outputs/contact_velocity_response/run_001
+parent_report: experiments/ab_training_force/run_001
+historical_checkpoint: outputs/ab_training_force/run_001/train/seed_7/G/attempt_01/prefix_0500.pt
+seed: 7
+arms: [Base, V, R, VR]
+velocity_arms: [V, VR]
+normalized_response_arms: [R, VR]
+maximum_trainings: 4
+maximum_parallel_workers: 2
+threads_per_worker: 1
+wall_clock_budget_seconds: 7200
+updates: 2000
+batch_size: 16
+autoregressive_horizon: 3
+milestone_updates: [0, 200, 500, 1000, 2000]
+evaluation_stages: [selected, exact_2000]
+velocity_channels:
+  order: [signed_normal, tangent_world_x, tangent_world_y, tangent_world_z]
+  position_in_context: [36, 37, 38, 39]
+  velocity_unit_m_s: 0.05
+  material_interpolation: current_surface_face_barycentric
+  gradient: frozen_geometry_normals_barycentrics_attached_current_node_velocity
+  spatial_encoding_columns_in_first_layer: [40, 58]
+response_units:
+  source: all_90_central_initial_pairs_native_labels_only
+  type_order: [detach, shift_left, shift_right, deeper, faster_down]
+  position_rule: vector_RMS_over_all_free_nodes_and_samples_per_type
+  velocity_rule: vector_RMS_over_all_free_nodes_and_samples_per_type
+  minimum_position_m: 1.0e-6
+  minimum_velocity_m_s: 1.0e-4
+  pair_coefficient: 1.0
+  direction_loss: false
+diagnostics:
+  history_update: 500
+  all_initial_pairs: 90
+  total_gradient_reference: all600_ordinary_plus_all90_pair_plus_all108_initial_three_step_AR_windows_and_mesh
+  gradient_multiplier: 100.0
+  ar_reference_start: 0
+  tanh_thresholds: [0.95, 0.99]
+  parameter_and_rng_unchanged_required: true
+selection:
+  common_five_step_joint_validation: unchanged
+  include_step_zero: true
+  interval: 50
+  intervention_direction_used_for_selection: false
+acceptance:
+  primary_weights: selected
+  relative_to: Base
+  contact: all_four_active_ROI_position_velocity_RMSE_strictly_lower
+  faster_down: all_three_starts_both_regions_both_fields_direction_cosine_strictly_positive
+  faster_down_starts: [70, 110, 150]
+  faster_down_primary_horizon: 1
+  all_intervention_horizons: [1, 5, 10, 20]
+  multistep: balanced_position_and_velocity_both_no_worse
+  physics: identical_complete_finite_exact_pins_no_flips_gate
+  independent_test_verified: false
+scope:
+  consistency_loss: false
+  state_update: original_joint_unchanged
+  unified_acceleration: false
+  graph_internal_force: false
+  contact_force_model: unchanged
+  seeds_added_automatically: false
+  parameter_search: false

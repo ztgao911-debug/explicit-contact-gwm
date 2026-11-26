@@ -1,0 +1,5 @@
+field,region,original_negative,original_nonpositive,original_undefined,original_min_cosine,original_mean_amplitude_ratio,consistent_negative,consistent_nonpositive,consistent_undefined,consistent_min_cosine,consistent_mean_amplitude_ratio
+position,active,3,3,0,-0.679252650792184,2.6050026814575378,3,3,0,-0.6083511368179766,1.7221934436605124
+position,contact_neighborhood,3,3,0,-0.7403145437031096,2.382459276359027,3,3,0,-0.6678123114761052,1.5631457943523148
+velocity,active,3,3,0,-0.5682303416507865,1.8723297224765953,3,3,0,-0.6215005284589582,1.9810074855506425
+velocity,contact_neighborhood,3,3,0,-0.6269998934940432,1.7790802667981505,3,3,0,-0.6835566605411646,1.8869518120073232

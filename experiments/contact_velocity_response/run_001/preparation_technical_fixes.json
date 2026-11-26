@@ -1,0 +1,29 @@
+{
+  "source": "scripts/run_contact_velocity_response.py",
+  "old_sha256": "d3a44dd2e891688bd9a8d65a620db0eb68927620049a1258364b8502ec9f1b8c",
+  "failure": {
+    "status": "technical_failure",
+    "error": "element 0 of tensors does not require grad and does not have a grad_fn",
+    "traceback": "Traceback (most recent call last):\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/scripts/run_contact_velocity_response.py\", line 447, in main\n    master(spec, config, parent, report, output, deadline, args.resume)\n    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/scripts/run_contact_velocity_response.py\", line 336, in master\n    freeze(spec, config, parent, report, output, deadline)\n    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/scripts/run_contact_velocity_response.py\", line 89, in freeze\n    probes = preflight(objects, data, config, output)\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/scripts/run_contact_velocity_response.py\", line 67, in preflight\n    feature_grad = torch.autograd.grad(path.last_context[..., 36:40].sum(), states[2][1])[0]\n                   ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/.venv/lib/python3.13/site-packages/torch/autograd/__init__.py\", line 594, in grad\n    result = _engine_run_backward(\n        outputs,\n    ...<5 lines>...\n        accumulate_grad=False,\n    )\n  File \"/Users/jabish/Desktop/explicit-contact-gwm/explicit-contact-gwm/.venv/lib/python3.13/site-packages/torch/autograd/graph.py\", line 1072, in _engine_run_backward\n    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        t_outputs, *args, **kwargs\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )  # Calls into the C++ engine to run the backward pass\n    ^\nRuntimeError: element 0 of tensors does not require grad and does not have a grad_fn\n",
+    "epoch": 1795673016.0210009,
+    "budget_not_reset": true
+  },
+  "formal_trainings_started": 0,
+  "optimizer_updates": 0,
+  "reason": "The new feature gradient probe used an existing no-contact central case; zero velocity channels correctly have no gradient. Use a current-contact central base case and inspect its first-step context.",
+  "new_sha256": "33314ba5fb7e4be28be46b1acb3ecdd67544450638ebabec7ab39faf77bda276",
+  "fixed_epoch": 1795673142.7175272,
+  "elapsed_seconds_since_failure": 126.6965262889862,
+  "model_loss_data_or_protocol_changed": false,
+  "technical_preparation_retries": 1,
+  "initial_cause_interpretation": "The new feature gradient probe used an existing no-contact central case; zero velocity channels correctly have no gradient. Use a current-contact central base case and inspect its first-step context.",
+  "confirmed_cause": "The final unrolled probe step had no active contact; the zero contact context/new velocity channels correctly had no grad_fn. The active-contact first-step context has a finite nonzero current-velocity gradient.",
+  "first_step_gradient_check_result": {
+    "terminal_to_first_position_gradient_norm": 2.3550288644331308,
+    "terminal_to_first_velocity_gradient_norm": 0.05934432475986275,
+    "new_features_to_current_velocity_gradient_norm": 4275.149352966981,
+    "central_current_contact_case": 6,
+    "train_inference_bitwise_equal": true,
+    "no_optimizer_steps": true
+  }
+}

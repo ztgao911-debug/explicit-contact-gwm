@@ -1,0 +1,30 @@
+[
+  {
+    "stage": "selected",
+    "arm": "original",
+    "weight_sha256": "2d83e8325e9ffe27a5ff0eb813e2ae609a11aa2bffb3610cf87306dc2a233902",
+    "model_tensor_sha256": "07f7de36d7530c1abb0e07162949a4b708b17c2e048b39b587980b21080d5c49",
+    "same_inference_class": true
+  },
+  {
+    "stage": "selected",
+    "arm": "consistent",
+    "weight_sha256": "4d014ed0c3d12ae55da24d771a4f733b541568a4076aece95d2728e966e2e304",
+    "model_tensor_sha256": "ebb35efe2ac95090b36b1e3bdcbfebd23ae7a1332b507335b15f75c116e693a4",
+    "same_inference_class": true
+  },
+  {
+    "stage": "exact_2000",
+    "arm": "original",
+    "weight_sha256": "9e3401c5dee6cc6fbfe2a0a415d7fd6cbb3a3a92bd57be5dc122c06f522ce744",
+    "model_tensor_sha256": "7a677c07357dd312e23ab13e198eb326e76d8c082ca83ae0e6c262e50dde5f7d",
+    "same_inference_class": true
+  },
+  {
+    "stage": "exact_2000",
+    "arm": "consistent",
+    "weight_sha256": "6b6ee80fa628bd142dd2e6794b0bbc7dc6aaf25479819b3b5fc2d3b0997ba6fb",
+    "model_tensor_sha256": "bf0730d838a085df445bfe9eed7e8f770eeb200abe63060ff668d890176a0292",
+    "same_inference_class": true
+  }
+]

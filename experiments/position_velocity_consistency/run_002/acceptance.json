@@ -1,0 +1,99 @@
+{
+  "primary_checkpoint": "same five-step joint validation including zero",
+  "same_physical_gate_both_pass": true,
+  "all_four_contact_errors_strictly_lower": false,
+  "faster_down_fewer_negative_cosines": false,
+  "faster_down_no_field_region_worsens_in_nonpositive_or_undefined": true,
+  "direction_acceptance": false,
+  "passes_requested_evidence_gate": false,
+  "contact_comparison": [
+    {
+      "metric": "contact_position_active_um",
+      "original": 103.6967927920558,
+      "consistent": 88.8424223311517,
+      "reduction_percent": 14.324811848994912,
+      "strictly_lower": true
+    },
+    {
+      "metric": "contact_position_ROI_um",
+      "original": 159.91920625838296,
+      "consistent": 136.4030294272965,
+      "reduction_percent": 14.705035987416759,
+      "strictly_lower": true
+    },
+    {
+      "metric": "contact_velocity_active_mm_s",
+      "original": 11.260568044166538,
+      "consistent": 11.15254410090127,
+      "reduction_percent": 0.9593116691944181,
+      "strictly_lower": true
+    },
+    {
+      "metric": "contact_velocity_ROI_mm_s",
+      "original": 18.05172756963113,
+      "consistent": 18.57245698019982,
+      "reduction_percent": -2.8846513917301086,
+      "strictly_lower": false
+    }
+  ],
+  "direction_comparison": [
+    {
+      "field": "position",
+      "region": "active",
+      "original_negative": 3,
+      "original_nonpositive": 3,
+      "original_undefined": 0,
+      "original_min_cosine": -0.679252650792184,
+      "original_mean_amplitude_ratio": 2.6050026814575378,
+      "consistent_negative": 3,
+      "consistent_nonpositive": 3,
+      "consistent_undefined": 0,
+      "consistent_min_cosine": -0.6083511368179766,
+      "consistent_mean_amplitude_ratio": 1.7221934436605124
+    },
+    {
+      "field": "position",
+      "region": "contact_neighborhood",
+      "original_negative": 3,
+      "original_nonpositive": 3,
+      "original_undefined": 0,
+      "original_min_cosine": -0.7403145437031096,
+      "original_mean_amplitude_ratio": 2.382459276359027,
+      "consistent_negative": 3,
+      "consistent_nonpositive": 3,
+      "consistent_undefined": 0,
+      "consistent_min_cosine": -0.6678123114761052,
+      "consistent_mean_amplitude_ratio": 1.5631457943523148
+    },
+    {
+      "field": "velocity",
+      "region": "active",
+      "original_negative": 3,
+      "original_nonpositive": 3,
+      "original_undefined": 0,
+      "original_min_cosine": -0.5682303416507865,
+      "original_mean_amplitude_ratio": 1.8723297224765953,
+      "consistent_negative": 3,
+      "consistent_nonpositive": 3,
+      "consistent_undefined": 0,
+      "consistent_min_cosine": -0.6215005284589582,
+      "consistent_mean_amplitude_ratio": 1.9810074855506425
+    },
+    {
+      "field": "velocity",
+      "region": "contact_neighborhood",
+      "original_negative": 3,
+      "original_nonpositive": 3,
+      "original_undefined": 0,
+      "original_min_cosine": -0.6269998934940432,
+      "original_mean_amplitude_ratio": 1.7790802667981505,
+      "consistent_negative": 3,
+      "consistent_nonpositive": 3,
+      "consistent_undefined": 0,
+      "consistent_min_cosine": -0.6835566605411646,
+      "consistent_mean_amplitude_ratio": 1.8869518120073232
+    }
+  ],
+  "one_seed_development_only": true,
+  "independent_test_verified": false
+}

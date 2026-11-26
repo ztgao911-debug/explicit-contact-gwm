@@ -1,0 +1,30 @@
+{
+  "status": "completed",
+  "historical_model_parameters_before": "07f7de36d7530c1abb0e07162949a4b708b17c2e048b39b587980b21080d5c49",
+  "historical_model_parameters_after": "07f7de36d7530c1abb0e07162949a4b708b17c2e048b39b587980b21080d5c49",
+  "rng_before": "871e24b9e1f386d93ec11bc8935c54c13fc8c5515ab7b03aa42bf8cc944a71e9",
+  "rng_after": "871e24b9e1f386d93ec11bc8935c54c13fc8c5515ab7b03aa42bf8cc944a71e9",
+  "parameters_unchanged": true,
+  "rng_unchanged": true,
+  "optimizer_steps": 0,
+  "parameter_grad_buffers_untouched": true,
+  "central_initial_pairs": 90,
+  "central_types": [
+    "detach",
+    "shift_left",
+    "shift_right",
+    "deeper",
+    "faster_down"
+  ],
+  "gradient_total_reference": "all600 ordinary + all90 pairs + all108 initial three-step AR windows + .001 mesh; x100; external and all-parameter totals separately",
+  "all_later_AR_start_offsets_included": false,
+  "left_samples_used_in_diagnostic": false,
+  "ordinary_gradient_l2": 20.920865832840885,
+  "AR_gradient_l2": 15.507036818000667,
+  "total_original_gradient_l2": 33.832296265552515,
+  "total_normalized_gradient_l2": 641.1287452540023,
+  "magnitude_alone_does_not_establish_gradient_dominance": true,
+  "checkpoint_path": "outputs/ab_training_force/run_001/train/seed_7/G/attempt_01/prefix_0500.pt",
+  "checkpoint_sha256": "5eb4c5a727dec84791f12108aa3b483dd5a794409996d99b38c8328029153a09",
+  "selected_step": 500
+}
